@@ -10,7 +10,7 @@ Browsing has a distinct layout for each task. Categories use image tiles, platfo
 
 The game page groups the gallery and release data above its section links. Game information and screenshots lead the description. Two rectangular resource panels sit at the end, one for saves and one for patches and tools. The Car List uses a graphite showroom with a generic vehicle illustration, the selected car's details and a searchable roster in cards or rows.
 
-The moving clock is an original startup graphic inspired by arcade loading transitions. It appears once per session and respects reduced motion. Featured slides overlap during their directional transition, and the home discovery panels reveal as they enter the viewport.
+The startup screen is a white gauge on black: a tapered needle sweeps clockwise and the ring glows behind it, after the loading dial in Gran Turismo 4. It appears once per session and respects reduced motion. Featured slides overlap during their directional transition, and the home discovery panels reveal as they enter the viewport.
 
 ## Asset references
 

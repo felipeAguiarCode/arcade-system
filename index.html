@@ -74,12 +74,9 @@
     <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.8 2 4 13h7.1L10.2 22 20 11h-7.1l.9-9Z" fill="currentColor" stroke="none"/></symbol>
   </svg>
   <div class="boot-screen" id="boot-screen" aria-hidden="true" hidden>
-    <svg class="boot-clock" viewBox="0 0 100 100">
-      <circle class="boot-clock-face" cx="50" cy="50" r="38"/>
-      <path class="boot-clock-ticks" d="M50 12v6m38 32h-6M50 88v-6M12 50h6"/>
-      <path class="boot-clock-hand" d="M50 60V24"/>
-      <circle cx="50" cy="50" r="3" fill="currentColor"/>
-    </svg>
+    <div class="boot-clock">
+      <svg viewBox="0 0 100 100"><path d="M50 3 57 49a7 7 0 1 1-14 0Z"/></svg>
+    </div>
   </div>
   <script src="boot.js"></script>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -87,7 +84,6 @@
     <header class="app-header">
       <a class="app-brand" href="#home" aria-label="Afterburn home">
         <span class="brand-emblem"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
-        <span>Afterburn</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#home" aria-current="page">Home</a>
@@ -98,8 +94,17 @@
       </nav>
       <div class="header-actions">
         <a class="header-favorites" href="#favorites" aria-label="Favorites"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span class="nav-count" id="favorites-count" aria-hidden="true" hidden></span></a>
-        <details class="header-resources"><summary aria-label="Resources"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></summary>
-          <div><a href="#tips">Driving tips</a><a href="#game-series">Game series</a></div>
+        <details class="header-resources"><summary aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></summary>
+          <div>
+            <nav class="menu-nav" aria-label="Main navigation">
+              <a href="#home" aria-current="page">Home</a>
+              <a href="#games">Games</a>
+              <a href="#car-database">Car Database</a>
+              <a href="#playlists">Playlists</a>
+              <a href="#platforms">Platforms</a>
+            </nav>
+            <a href="#game-series">Game series</a>
+          </div>
         </details>
       </div>
     </header>
@@ -155,9 +160,9 @@
             <header class="shelf-heading" data-reveal="rise"><h2 id="playlist-shelf-title">Playlists</h2><a class="text-action" href="#playlists">Browse playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
             <div class="playlist-feature" id="playlist-feature"></div>
           </section>
-          <section class="archive-section" id="tips" aria-labelledby="tips-title">
-            <header class="shelf-heading"><h2 id="tips-title">Driving tips</h2></header>
-            <div class="tips-grid" id="tip-grid"></div>
+          <section class="archive-section" id="selected-games" aria-labelledby="selected-games-title">
+            <header class="shelf-heading" data-reveal="rise"><h2 id="selected-games-title">Selected games</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <div class="showcase" id="showcase"></div>
           </section>
         </div>
 
@@ -222,13 +227,53 @@
         <div class="detail-page" id="game-detail" hidden></div>
         <noscript><p class="empty-state">Enable JavaScript to browse the archive.</p></noscript>
 
-        <footer class="archive-footer">
-          <span>Afterburn · Independent arcade racing archive</span>
-          <nav aria-label="Archive resources"><a href="#tips">Driving tips</a><a href="#game-series">Game series</a></nav>
-          <button class="footer-top" type="button">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up-right"></use></svg></button>
-        </footer>
       </main>
     </div>
+    <footer class="archive-footer">
+      <div class="footer-main">
+        <div class="footer-intro">
+          <a class="footer-brand" href="#home"><span class="brand-emblem"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>Afterburn</a>
+          <p>An independent archive of arcade racing games, from the first checkpoint runs to modern cabinets.</p>
+          <dl class="footer-stats" id="footer-stats"></dl>
+        </div>
+        <div class="footer-links">
+          <nav aria-labelledby="footer-explore">
+            <h2 id="footer-explore">Explore</h2>
+            <ul>
+              <li><a href="#games">Game library</a></li>
+              <li><a href="#car-database">Car Database</a></li>
+              <li><a href="#playlists">Playlists</a></li>
+              <li><a href="#game-series">Game series</a></li>
+              <li><a href="#favorites">Favorites</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-styles">
+            <h2 id="footer-styles">Race styles</h2>
+            <ul>
+              <li><a href="#playlists/wangan">Highway Street Racing</a></li>
+              <li><a href="#playlists/touge">Touge</a></li>
+              <li><a href="#playlists/street">Street racing</a></li>
+              <li><a href="#playlists/drift">Drift sessions</a></li>
+              <li><a href="#playlists/rally">Rally stages</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-platforms">
+            <h2 id="footer-platforms">Platforms</h2>
+            <ul>
+              <li><a href="#games/ps1">PlayStation</a></li>
+              <li><a href="#games/ps2">PlayStation 2</a></li>
+              <li><a href="#games/psp">PlayStation Portable</a></li>
+              <li><a href="#games/dreamcast">Dreamcast</a></li>
+              <li><a href="#games/mame">Arcade · MAME</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Game titles, covers, screenshots and trademarks belong to their respective owners.</p>
+        <button class="footer-top" type="button">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+      </div>
+    </footer>
   </div>
   <dialog class="media-dialog" id="media-dialog" aria-label="Game screenshot">
     <form method="dialog"><button class="round-control" type="submit" aria-label="Close screenshot" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></form>

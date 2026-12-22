@@ -31,13 +31,16 @@
   const search = document.querySelector("#game-search");
   const clearSearch = document.querySelector("#clear-search");
   const shortcut = document.querySelector("#search-shortcut");
-  const homeSections = ["categories", "series", "platforms", "featured", "playlist-shelf", "tips", "main-content"];
+  const homeSections = ["categories", "series", "platforms", "featured", "playlist-shelf", "selected-games", "main-content"];
   const spotlight = document.querySelector(".spotlight");
   const spotlightStack = document.querySelector("#spotlight-stack");
   const spotlightSlide = document.querySelector("#spotlight-slide");
   const spotlightDots = document.querySelector("#spotlight-dots");
   const spotlightGames = ["tokyo-xtreme-racer-3", "initial-d-special-stage", "wangan-midnight-portable",
     "racing-lagoon", "ridge-racer-2"].map(slug => bySlug.get(slug));
+  const showcaseGames = ["tokyo-xtreme-racer-zero", "auto-modellista", "midnight-club-3-dub-edition-remix",
+    "kaido-battle-2-chain-reaction", "need-for-speed-high-stakes", "wangan-midnight-maximum-tune-6rr",
+    "ridge-racer", "d1-professional-drift-grand-prix-series"].map(slug => bySlug.get(slug));
   const seriesSection = document.querySelector("#series");
   const seriesPicker = document.querySelector("#series-picker");
   const seriesFeature = document.querySelector("#series-feature");
@@ -142,30 +145,6 @@
       code, { name: platform.emulator, platform: platform.name, site: platform.site, steps: platform.steps, source: platform.site }
     ]))
   };
-
-  const tips = [
-    {
-      icon: "road",
-      title: "Highway Street Racing · Win the exit",
-      body: "Look past the car ahead and check the next bend before you pull out. Lift early where the road tightens, then use the full width of your lane to build speed on exit. In SP battles, a clean run keeps more pressure on your rival than a risky pass."
-    },
-    {
-      icon: "flag",
-      title: "Touge · Brake before turn-in",
-      body: "Finish most of your braking before the hairpin, pick a gear, and wait until you can see the exit before adding power. A late apex helps when a corner tightens or when another bend follows immediately."
-    },
-    {
-      icon: "garage",
-      title: "Drift · Work on transitions",
-      body: "Practice a two-corner section in the same car. Unwind the steering as the car crosses the center line and feed the throttle back in progressively. Compare consecutive runs for repeatable lines and smooth transitions."
-    },
-    {
-      icon: "sliders",
-      title: "Emulation · Start at native resolution",
-      body: "Run a full race at 1× and check for stuttering, missing effects, or slowdowns. Try the 2× preset after the same race runs smoothly. Use the native preset again if higher resolution causes artifacts or frame pacing issues.",
-      link: "Find presets by game"
-    }
-  ];
 
   function icon(name, className = "") {
     return `<svg class="icon ${className}" aria-hidden="true"><use href="#i-${name}"></use></svg>`;
@@ -552,12 +531,42 @@
       renderHomeShelf();
     });
     renderHomeShelf();
-    document.querySelector("#tip-grid").innerHTML = tips.map(tip => `<details class="tip" data-reveal="rise">
-      <summary><span class="square-icon">${icon(tip.icon)}</span><h3>${tip.title}</h3>${icon("chevron")}</summary>
-      <div class="tip-content"><p>${tip.body}</p>
-        ${tip.link ? `<a class="source-link" href="#games">${tip.link} ${icon("arrow")}</a>` : ""}
-      </div>
-    </details>`).join("");
+    renderShowcase();
+  }
+
+  function renderShowcase() {
+    const showcase = document.querySelector("#showcase");
+    showcase.innerHTML = `<div class="showcase-list">${showcaseGames.map((game, index) =>
+      `<a class="showcase-row" href="#game/${game.slug}" data-showcase-index="${index}">
+        <img src="${showcaseScreens(game)[0]}" alt="" loading="lazy" decoding="async">
+        <span class="showcase-row-copy"><strong>${escapeHtml(game.title)}</strong>${genreTags(game.style)}</span>
+        <span class="showcase-row-meta">${platformBadge(game.platform)}${gameYear(game)}</span>
+      </a>`).join("")}</div>
+      <div class="showcase-previews">${showcaseGames.map(game => `<article class="showcase-preview">
+        <h3>${escapeHtml(game.title)}</h3>
+        <p>${escapeHtml(game.description)}</p>
+        <div class="showcase-screens">${showcaseScreens(game).map(source =>
+          `<img src="${source}" alt="" loading="lazy" decoding="async">`).join("")}</div>
+        ${gameFacts(game)}
+      </article>`).join("")}</div>`;
+    const rows = showcase.querySelectorAll(".showcase-row");
+    const previews = showcase.querySelectorAll(".showcase-preview");
+    const select = index => {
+      rows.forEach((row, position) => row.classList.toggle("is-selected", position === index));
+      previews.forEach((preview, position) => preview.classList.toggle("is-selected", position === index));
+    };
+    for (const type of ["pointerover", "focusin"]) {
+      showcase.addEventListener(type, event => {
+        const row = event.target.closest(".showcase-row");
+        if (row) select(Number(row.dataset.showcaseIndex));
+      });
+    }
+    select(0);
+  }
+
+  function showcaseScreens(game) {
+    const media = gameMedia[game.slug];
+    return media.screens.slice(0, 4).map(screen => screenPreview(media, screen));
   }
 
   function renderHomeShelf() {
@@ -1301,7 +1310,7 @@
   }
 
   function setNav(section) {
-    for (const link of document.querySelectorAll(".site-nav a, .header-favorites")) {
+    for (const link of document.querySelectorAll(".site-nav a, .menu-nav a, .header-favorites")) {
       if (link.hash === `#${section}`) {
         link.setAttribute("aria-current", ["home", "games", "car-database", "playlists", "favorites"].includes(section) ? "page" : "location");
       }
@@ -1557,6 +1566,9 @@
     }
     if (!button.isConnected) document.getElementById("favorites-title").focus({ preventScroll: true });
   });
+  document.querySelector("#footer-stats").innerHTML = [
+    [catalog.length, "Games"], [series.length, "Series"], [Object.keys(platforms).length, "Platforms"]
+  ].map(([count, label]) => `<div><dt>${label}</dt><dd>${count}</dd></div>`).join("");
   document.querySelector(".footer-top").addEventListener("click", () => window.scrollTo({ top: 0 }));
   databasePage.querySelector("form").addEventListener("submit", event => event.preventDefault());
   databaseSearch.addEventListener("input", () => {
@@ -1582,8 +1594,17 @@
       databaseSearch.focus();
     }
   });
-  document.querySelector(".header-resources").addEventListener("click", event => {
-    if (event.target.closest("a")) event.currentTarget.open = false;
+  const headerMenu = document.querySelector(".header-resources");
+  headerMenu.addEventListener("click", event => {
+    if (event.target.closest("a")) headerMenu.open = false;
+  });
+  headerMenu.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !headerMenu.open) return;
+    headerMenu.open = false;
+    headerMenu.querySelector("summary").focus();
+  });
+  document.addEventListener("pointerdown", event => {
+    if (!headerMenu.contains(event.target)) headerMenu.open = false;
   });
   playlistBrowser.addEventListener("click", event => {
     const button = event.target.closest("[data-playlist-group]");

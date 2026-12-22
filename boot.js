@@ -7,10 +7,10 @@
 
   const screen = document.getElementById("boot-screen");
   screen.hidden = false;
-  const minimum = performance.now() + 850;
+  const minimum = performance.now() + 1650;
   function dismiss() {
     screen.classList.add("boot-finished");
-    setTimeout(() => { screen.hidden = true; }, 220);
+    setTimeout(() => { screen.hidden = true; }, 300);
   }
   const fallback = setTimeout(dismiss, 2600);
   window.addEventListener("DOMContentLoaded", () => {
