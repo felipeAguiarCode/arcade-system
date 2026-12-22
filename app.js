@@ -84,6 +84,7 @@
   const databaseList = databasePage.querySelector("#database-cars");
   const databasePager = databasePage.querySelector(".database-pagination");
   const databasePageSize = 24;
+  const carPhotos = window.afterburnCarPhotos;
   let carIndex;
   let carPage = 0;
 
@@ -814,7 +815,7 @@
       </header>
       <p class="roster-coverage">${roster?.complete ? "Complete roster" : "Documented entries · roster incomplete"}${scope}</p>
       <div class="garage-stage" id="garage-stage">
-        <figure class="garage-display">${garageIllustration}<figcaption>Vehicle illustration</figcaption></figure>
+        <figure class="garage-display"></figure>
         <div class="garage-spec" aria-live="polite"></div>
       </div>
       <div class="showroom-filters">
@@ -862,11 +863,14 @@
   }
 
   function databaseCar(car, games) {
+    const photo = carPhotos.resolve(car.photoCar);
     return `<details class="database-car">
       <summary>
+        <span class="database-car-photo">${carThumbnail(car.photoCar)}</span>
         <span class="database-car-identity">${carManufacturer(car.make)}<strong>${escapeHtml(car.name)}</strong></span>
         <span class="database-game-count">${gameCount(games.length)}</span>${icon("chevron")}
       </summary>
+      ${photo ? `<p class="database-photo-credit">${carPhotoCaption(photo)}</p>` : ""}
       <ul class="database-appearances">${games.map(({ game, models }) =>
         `<li><a href="#game/${game.slug}/cars">
           ${coverImage(game, "catalog-cover")}
@@ -906,6 +910,19 @@
 
   const garageIllustration = '<img src="assets/icons/car-icon.png" width="1536" height="1024" alt="" decoding="async">';
 
+  function carThumbnail(car) {
+    const photo = carPhotos.resolve(car);
+    return photo
+      ? `<img class="car-photo" src="${photo.src}" width="640" height="400" alt="" loading="lazy" decoding="async">`
+      : garageIllustration;
+  }
+
+  function carPhotoCaption(photo) {
+    const license = photo.licenseUrl ? linkOut(photo.licenseUrl, escapeHtml(photo.license)) : escapeHtml(photo.license);
+    return `<strong>${photo.representative ? "Representative photo: " : ""}${escapeHtml(photo.title)}</strong>
+      <span>${linkOut(photo.source, escapeHtml(photo.author))} · ${license}</span>`;
+  }
+
   function selectGarageCar(index) {
     selectedCar = index;
     for (const button of detail.querySelectorAll("[data-car-select]")) {
@@ -914,7 +931,14 @@
     const stage = detail.querySelector("#garage-stage");
     const car = index === null ? undefined : rosterCars(activeGame)[index];
     stage.hidden = !car;
-    if (car) stage.querySelector(".garage-spec").innerHTML = `
+    if (!car) return;
+    const photo = carPhotos.resolve(car);
+    const display = stage.querySelector(".garage-display");
+    display.classList.toggle("has-photo", Boolean(photo));
+    display.innerHTML = photo
+      ? `<img src="${photo.src}" width="640" height="400" alt="${escapeHtml(photo.title)}" decoding="async"><figcaption>${carPhotoCaption(photo)}</figcaption>`
+      : `${garageIllustration}<figcaption>Vehicle illustration</figcaption>`;
+    stage.querySelector(".garage-spec").innerHTML = `
         ${carManufacturer(car.make)}
         <h3>${escapeHtml(car.label || car.model)}</h3>
         ${car.label && car.label !== car.model ? `<p>${escapeHtml(car.model)}</p>` : ""}
@@ -945,7 +969,7 @@
       list.innerHTML = `<table class="car-table">
         <thead><tr><th scope="col">Car</th><th scope="col">Manufacturer</th><th scope="col">Drivetrain</th></tr></thead>
         <tbody>${cars.map(([index, car]) => `<tr>
-          <th scope="row"><button type="button" data-car-select="${index}"><span>${carName(car)}</span>${icon("arrow")}</button></th>
+          <th scope="row"><button type="button" data-car-select="${index}"><span class="car-row-photo">${carThumbnail(car)}</span><span class="car-row-name">${carName(car)}</span>${icon("arrow")}</button></th>
           <td>${escapeHtml(car.make)}</td><td>${drivetrain(car)}</td>
         </tr>`).join("")}</tbody>
       </table>`;
@@ -953,7 +977,7 @@
       list.innerHTML = `<ul class="showroom-grid">${cars.map(([index, car]) => `<li class="showroom-card">
         <button type="button" data-car-select="${index}">
           ${carManufacturer(car.make)}
-          <span class="car-tile">${garageIllustration}</span>
+          <span class="car-tile">${carThumbnail(car)}</span>
           <span class="car-tile-info">
           <span class="car-card-name">${carName(car)}</span>
           ${drivetrain(car)}
