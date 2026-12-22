@@ -12,4 +12,6 @@ The [track research skill](../.agents/skills/arcade-track-research/SKILL.md) and
 
 The Car Database indexes the same rosters as the individual game pages. Its known model families group the same chassis across games while the game appearances show their documented in-game labels and variants.
 
+Car photos are matched to roster names in `data/car-photos.js`. Run `node database/photos.cjs` after changing a roster or a photo to check the images and credits.
+
 The Main Story estimates in `data/game-details.js` are recorded from a [public snapshot of HowLongToBeat](https://github.com/KasumiL5x/hltb-scraper/blob/master/all-games-processed.csv). The site links each estimate to its matching game page. A missing Main Story result stays unspecified.

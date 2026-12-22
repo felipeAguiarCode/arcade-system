@@ -26,6 +26,11 @@
     return generation ? `${family[2]} (${generation})` : model;
   }
 
+  function photoRank(car) {
+    const photo = window.afterburnCarPhotos?.match(car);
+    return photo ? (photo.representative ? 1 : 2) : 0;
+  }
+
   function index(games, rosters) {
     const entries = new Map();
     for (const game of games) {
@@ -35,6 +40,9 @@
         const key = normalize(`${make} ${name}`);
         if (!entries.has(key)) entries.set(key, { make, name, terms: new Set(), games: new Map() });
         const entry = entries.get(key);
+        // Prefer an appearance that names the generation for the entry photo.
+        const rank = photoRank(car);
+        if (!entry.photoCar || rank > entry.photoRank) Object.assign(entry, { photoCar: car, photoRank: rank });
         const terms = [`${make} ${name}`, model, label].filter(Boolean).map(normalize);
         terms.forEach(term => entry.terms.add(term));
         if (!entry.games.has(game.slug)) entry.games.set(game.slug, { game, models: new Set() });
