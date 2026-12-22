@@ -6,10 +6,15 @@
   } catch {}
 
   const screen = document.getElementById("boot-screen");
+  const root = document.documentElement;
   screen.hidden = false;
+  root.dataset.boot = "running";
   const minimum = performance.now() + 1650;
   function dismiss() {
     screen.classList.add("boot-finished");
+    root.dataset.boot = "reveal";
+    document.dispatchEvent(new Event("afterburn:reveal"));
+    setTimeout(() => { delete root.dataset.boot; }, 1400);
     setTimeout(() => { screen.hidden = true; }, 300);
   }
   const fallback = setTimeout(dismiss, 2600);

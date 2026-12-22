@@ -3,10 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eeeee7">
+  <meta name="theme-color" content="#e1e3d9">
+  <meta name="color-scheme" content="light">
   <meta name="description" content="Explore arcade racing by series, platform and driving style. Find car lists, course maps, saves and emulator tools.">
   <title>Afterburn — Arcade Racing Archive</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Afterburn — Arcade Racing Archive">
+  <meta property="og:description" content="Explore arcade racing by series, platform and driving style.">
   <link rel="icon" href="assets/afterburn.png" type="image/png">
+  <link rel="preload" href="assets/type/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/type/barlow-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href=".design-system/styles.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="archive.css">
@@ -123,6 +129,7 @@
             <div class="spotlight-controls">
               <div class="spotlight-dots" id="spotlight-dots" role="group" aria-label="Select a featured game"></div>
               <div class="spotlight-arrows">
+                <button class="round-control" id="spotlight-toggle" type="button"></button>
                 <button class="round-control" type="button" data-spotlight-step="-1" aria-label="Previous featured game"><svg class="icon" aria-hidden="true"><use href="#i-back"></use></svg></button>
                 <button class="round-control" type="button" data-spotlight-step="1" aria-label="Next featured game"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
               </div>
@@ -130,11 +137,11 @@
           </section>
 
           <section class="archive-section" id="categories" aria-labelledby="categories-title">
-            <header class="shelf-heading" data-reveal="rise"><h2 id="categories-title">Explore by category</h2><a class="text-action" href="#playlists">All playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <header class="shelf-heading" data-reveal="title"><h2 id="categories-title">Explore by category</h2><a class="text-action" href="#playlists">All playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
             <div class="category-rail" id="category-rail"></div>
           </section>
           <section class="archive-section" id="series" aria-labelledby="series-title">
-            <header class="shelf-heading">
+            <header class="shelf-heading" data-reveal="title">
               <h2 id="series-title">Game series</h2>
               <div class="series-heading-actions">
                 <a class="text-action" href="#game-series">All series <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -147,11 +154,11 @@
             <div class="series-feature" id="series-feature" data-reveal="panel"></div>
           </section>
           <section class="archive-section" id="platforms" aria-labelledby="platforms-title">
-            <header class="shelf-heading" data-reveal="rise"><h2 id="platforms-title">Explore by platform</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <header class="shelf-heading" data-reveal="title"><h2 id="platforms-title">Explore by platform</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
             <div class="platform-grid" id="platform-grid"></div>
           </section>
           <section class="archive-section" id="featured" aria-labelledby="featured-title">
-            <header class="shelf-heading">
+            <header class="shelf-heading" data-reveal="title">
               <h2 id="featured-title">Explore the collection</h2>
               <a class="text-action" href="#games">View all <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
             </header>
@@ -159,11 +166,11 @@
             <div class="game-grid featured-grid" id="featured-grid"></div>
           </section>
           <section class="archive-section" id="playlist-shelf" aria-labelledby="playlist-shelf-title">
-            <header class="shelf-heading" data-reveal="rise"><h2 id="playlist-shelf-title">Playlists</h2><a class="text-action" href="#playlists">Browse playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <header class="shelf-heading" data-reveal="title"><h2 id="playlist-shelf-title">Playlists</h2><a class="text-action" href="#playlists">Browse playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
             <div class="playlist-feature" id="playlist-feature"></div>
           </section>
           <section class="archive-section" id="selected-games" aria-labelledby="selected-games-title">
-            <header class="shelf-heading" data-reveal="rise"><h2 id="selected-games-title">Selected games</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <header class="shelf-heading" data-reveal="title"><h2 id="selected-games-title">Selected games</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
             <div class="showcase" id="showcase"></div>
           </section>
         </div>
@@ -175,12 +182,12 @@
           <form class="library-controls" id="library-controls" role="search" aria-label="Filter the game library">
             <div class="library-query"><label for="game-search">Search games</label><span class="library-search">
               <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
-              <input id="game-search" type="search" placeholder="Title, year or keyword" autocomplete="off">
+              <input id="game-search" name="q" type="search" placeholder="Title, year or keyword…" autocomplete="off" spellcheck="false" enterkeyhint="search">
               <button id="clear-search" type="button" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
               <kbd id="search-shortcut" aria-hidden="true">/</kbd>
             </span></div>
-            <label><span>Platform</span><select id="library-platform"></select></label>
-            <label><span>Publisher</span><select id="library-publisher"></select></label>
+            <label><span>Platform</span><select id="library-platform" name="platform"></select></label>
+            <label><span>Publisher</span><select id="library-publisher" name="publisher"></select></label>
             <div class="library-tag-control"><span id="library-tag-label">Hashtags</span>
               <details class="library-tags" id="library-tags">
                 <summary aria-labelledby="library-tag-label library-tag-summary"><span id="library-tag-summary">All hashtags</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></summary>
@@ -190,6 +197,7 @@
             <button class="text-action reset-library" type="button" id="reset-library" hidden>Clear filters</button>
             <div id="library-active-tags" class="library-active-tags" hidden></div>
           </form>
+          <h2 class="sr-only">Results</h2>
           <div class="game-grid" id="game-grid"></div>
         </section>
 
@@ -201,9 +209,9 @@
           </header>
           <form class="database-controls" role="search" aria-label="Filter the car database">
             <label class="database-query"><span>Search cars</span><span class="library-search"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
-              <input id="database-search" type="search" placeholder="Model, chassis code or make" autocomplete="off"></span></label>
-            <label><span id="database-make-label">Manufacturer</span><select id="database-make" aria-labelledby="database-make-label"><option value="">All manufacturers</option></select></label>
-            <label><span id="database-platform-label">Platform</span><select id="database-platform" aria-labelledby="database-platform-label"><option value="">All platforms</option></select></label>
+              <input id="database-search" name="q" type="search" placeholder="Model, chassis code or make…" autocomplete="off" spellcheck="false" enterkeyhint="search"></span></label>
+            <label><span id="database-make-label">Manufacturer</span><select id="database-make" name="make" aria-labelledby="database-make-label"><option value="">All manufacturers</option></select></label>
+            <label><span id="database-platform-label">Platform</span><select id="database-platform" name="platform" aria-labelledby="database-platform-label"><option value="">All platforms</option></select></label>
           </form>
           <div class="database-index">
             <header class="database-index-heading"><h2>Vehicles</h2><p id="database-results" role="status"></p></header>
@@ -223,6 +231,7 @@
 
         <section class="library-page" id="favorites-page" aria-labelledby="favorites-title" hidden>
           <header class="page-heading"><div><h1 id="favorites-title" tabindex="-1">Favorites</h1><p id="favorite-summary"></p></div><a class="text-action" href="#games">Browse library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+          <h2 class="sr-only">Saved games</h2>
           <div class="game-grid" id="favorite-grid"></div>
         </section>
 
@@ -234,7 +243,7 @@
     <footer class="archive-footer">
       <div class="footer-main">
         <div class="footer-intro">
-          <a class="footer-brand" href="#home"><span class="brand-emblem"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>Afterburn</a>
+          <a class="footer-brand" href="#home" translate="no"><span class="brand-emblem"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>Afterburn</a>
           <p>An independent archive of arcade racing games, from the first checkpoint runs to modern cabinets.</p>
           <dl class="footer-stats" id="footer-stats"></dl>
         </div>

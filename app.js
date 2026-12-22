@@ -36,6 +36,7 @@
   const spotlightStack = document.querySelector("#spotlight-stack");
   const spotlightSlide = document.querySelector("#spotlight-slide");
   const spotlightDots = document.querySelector("#spotlight-dots");
+  const spotlightToggle = document.querySelector("#spotlight-toggle");
   const spotlightGames = ["tokyo-xtreme-racer-3", "initial-d-special-stage", "wangan-midnight-portable",
     "racing-lagoon", "ridge-racer-2"].map(slug => bySlug.get(slug));
   const showcaseGames = ["tokyo-xtreme-racer-zero", "auto-modellista", "midnight-club-3-dub-edition-remix",
@@ -73,6 +74,7 @@
   let spotlightTimer;
   let spotlightHovered = false;
   let spotlightInView = true;
+  let spotlightPlaying = !reducedMotion.matches;
   let shelfPlatform = "all";
   let seriesIndex = 0;
   let seriesTimer;
@@ -147,6 +149,28 @@
     ]))
   };
 
+  // Every history entry keeps its own scroll position, so Back returns to the same card.
+  const scrollPositions = new Map(readScrollPositions());
+  let historyEntry;
+
+  function readScrollPositions() {
+    try { return JSON.parse(sessionStorage.getItem("afterburn-scroll")) ?? []; } catch { return []; }
+  }
+
+  // Returns the saved position when the reader comes back to an entry, or null for a new one.
+  function enterHistoryEntry() {
+    historyEntry = history.state?.entry;
+    if (historyEntry) return scrollPositions.get(historyEntry) ?? null;
+    historyEntry = `${Date.now()}-${Math.random()}`;
+    replaceUrl(location.href, { entry: historyEntry });
+    return null;
+  }
+
+  // Safari throws when the address changes too often, such as during fast typing.
+  function replaceUrl(url, state = history.state) {
+    try { history.replaceState(state, "", url); } catch {}
+  }
+
   function icon(name, className = "") {
     return `<svg class="icon ${className}" aria-hidden="true"><use href="#i-${name}"></use></svg>`;
   }
@@ -180,7 +204,7 @@
   }
 
   function linkOut(url, label) {
-    return `<a class="source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label} ${icon("up-right")}</a>`;
+    return `<a class="source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label} ${icon("up-right")}<span class="sr-only"> (opens in a new tab)</span></a>`;
   }
 
   function coverImage(game, className, alt = "") {
@@ -243,7 +267,7 @@
           </div>
           <div class="game-card-body">
             <div class="card-platform">${platformBadge(game.platform)}${gameFacts(game)}</div>
-            <div class="game-name-row"><h3>${escapeHtml(game.title)}</h3>${gameYear(game)}</div>
+            <div class="game-name-row"><h3 translate="no">${escapeHtml(game.title)}</h3>${gameYear(game)}</div>
             <div class="card-bottom">
               ${genreTags(game.style)}
               ${icon("arrow", "card-link")}
@@ -273,7 +297,7 @@
         <div class="spotlight-actions"><a class="action action-primary" href="#game/${game.slug}">Explore game ${icon("arrow")}</a>${favoriteButton(game)}</div>
       </div>
       <div class="spotlight-visual">
-        <img class="spotlight-image" src="${landscape(game)}" alt="${escapeHtml(`${game.title} gameplay`)}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""}>
+        <img class="spotlight-image" src="${landscape(game)}" alt="${escapeHtml(`${game.title} gameplay`)}" decoding="async" fetchpriority="${index === 0 ? "high" : "low"}">
       </div>
     </article>`;
   }
@@ -301,10 +325,12 @@
     if (animate) {
       outgoing.classList.add("spotlight-leaving");
       const easing = "cubic-bezier(.16,1,.3,1)";
-      const leadingEdge = index > spotlightIndex ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)";
+      const wipe = index > spotlightIndex
+        ? ["polygon(115% 0, 115% 0, 115% 100%, 100% 100%)", "polygon(0% 0, 115% 0, 115% 100%, -15% 100%)"]
+        : ["polygon(-15% 0, 0% 0, -15% 100%, -15% 100%)", "polygon(-15% 0, 115% 0, 100% 100%, -15% 100%)"];
       const reveal = incoming.querySelector(".spotlight-image").animate([
-        { clipPath: leadingEdge }, { clipPath: "inset(0)" }
-      ], { duration: 470, easing });
+        { clipPath: wipe[0], scale: 1.06 }, { clipPath: wipe[1], scale: 1 }
+      ], { duration: 620, easing });
       reveal.onfinish = () => outgoing.classList.remove("spotlight-leaving");
       incoming.querySelector("h2").animate([
         { opacity: .45, translate: `${index > spotlightIndex ? "8px" : "-8px"} 0` },
@@ -333,7 +359,7 @@
 
   function scheduleSpotlight() {
     clearTimeout(spotlightTimer);
-    if (spotlightHovered || !spotlightInView || home.hidden || document.hidden || reducedMotion.matches ||
+    if (spotlightHovered || !spotlightInView || home.hidden || document.hidden || !spotlightPlaying ||
       spotlight.querySelector(":focus-visible")) return;
     spotlightTimer = setTimeout(() => renderSpotlight(spotlightIndex + 1), rotationDelay);
   }
@@ -450,12 +476,12 @@
     for (const tag of selectedTags()) params.append("tag", tag);
     const platform = libraryPlatform.value ? `/${libraryPlatform.value.toLowerCase()}` : "";
     const query = params.size ? `?${params}` : "";
-    history.replaceState(null, "", `#games${platform}${query}`);
     renderLibrary();
+    replaceUrl(`#games${platform}${query}`);
   }
 
   function resetLibrary() {
-    history.replaceState(null, "", "#games");
+    replaceUrl("#games");
     readLibraryFilters();
     search.focus();
   }
@@ -469,7 +495,7 @@
     libraryPublisher.innerHTML = '<option value="">All publishers</option>' + publishers.map(publisher =>
       `<option>${escapeHtml(publisher)}</option>`).join("");
     tagOptions.insertAdjacentHTML("beforeend", tags.map(tag =>
-      `<label><input type="checkbox" value="${escapeHtml(tag)}"> #${escapeHtml(tag)}</label>`).join(""));
+      `<label><input type="checkbox" name="tag" value="${escapeHtml(tag)}"> #${escapeHtml(tag)}</label>`).join(""));
     libraryControls.addEventListener("submit", event => event.preventDefault());
     libraryControls.addEventListener("change", event => {
       if (event.target !== search) updateLibraryFilters();
@@ -538,7 +564,7 @@
   function renderShowcase() {
     const showcase = document.querySelector("#showcase");
     showcase.innerHTML = `<div class="showcase-list">${showcaseGames.map((game, index) =>
-      `<a class="showcase-row" href="#game/${game.slug}" data-showcase-index="${index}">
+      `<a class="showcase-row" href="#game/${game.slug}" data-showcase-index="${index}" data-reveal="panel">
         <img src="${showcaseScreens(game)[0]}" alt="" loading="lazy" decoding="async">
         <span class="showcase-row-copy"><strong>${escapeHtml(game.title)}</strong>${genreTags(game.style)}</span>
         <span class="showcase-row-meta">${platformBadge(game.platform)}${gameYear(game)}</span>
@@ -618,9 +644,10 @@
     const matches = seriesGames(activeSeries);
     const lead = seriesLead(activeSeries, matches);
     const versions = matches.filter(game => game !== lead);
+    const previousArt = seriesFeature.querySelector(".series-art img")?.getAttribute("src");
     seriesFeature.innerHTML = `
-      <a class="series-art" href="#series/${activeSeries.id}">
-        <img src="${landscape(lead)}" alt="" loading="lazy" decoding="async">
+      <a class="series-art" href="#series/${activeSeries.id}"${previousArt ? ` style="background-image: url('${previousArt}')"` : ""}>
+        <img src="${landscape(lead)}" alt="" decoding="sync">
         <span class="series-story"><strong>${escapeHtml(activeSeries.title)}</strong><span>${escapeHtml(activeSeries.desc)}</span><span class="series-link">Explore series ${icon("arrow")}</span></span>
       </a>
       <div class="series-entries">
@@ -634,6 +661,8 @@
     clearTimeout(seriesTimer);
     if (!seriesPlaying || !seriesInView || seriesHovered || home.hidden || document.hidden ||
       seriesFeature.contains(document.activeElement) || seriesSection.querySelector(":focus-visible")) return;
+    const upcoming = featuredSeries[(seriesIndex + 1) % featuredSeries.length];
+    new Image().src = landscape(seriesLead(upcoming, seriesGames(upcoming)));
     seriesTimer = setTimeout(() => renderSeries((seriesIndex + 1) % featuredSeries.length), rotationDelay);
   }
 
@@ -733,7 +762,7 @@
         <div>${featuredPlatforms.map(platformBadge).join("")}</div>
       </div>
       <section class="series-timeline" aria-labelledby="timeline-title">
-        <header class="shelf-heading" data-reveal="rise"><h2 id="timeline-title">Release timeline</h2></header>
+        <header class="shelf-heading" data-reveal="title"><h2 id="timeline-title">Release timeline</h2></header>
         ${[...groups].map(([year, entries]) => `<div class="timeline-group" data-reveal="rise">
           <div class="timeline-year" aria-hidden="true">${year}</div>
           <div class="timeline-games">${entries.map(rowLink).join("")}</div>
@@ -745,7 +774,7 @@
       </nav>`;
   }
 
-  function renderPlaylists(id) {
+  function renderPlaylists(id, query) {
     const selected = collections.find(item => item.id === id);
     const heading = document.getElementById("playlists-title");
     if (selected) {
@@ -759,6 +788,8 @@
     }
     heading.textContent = "Playlists";
     const groups = [...new Set(collections.map(item => item.group))];
+    const requested = new URLSearchParams(query).get("group");
+    if (groups.includes(requested)) playlistGroup = requested;
     playlistBrowser.innerHTML = `<div class="playlist-groups" role="group" aria-label="Playlist groups">
       ${groups.map(group => `<button class="filter-button" data-playlist-group="${group}" type="button" aria-pressed="${group === playlistGroup}">${group}</button>`).join("")}
     </div><div class="playlist-rows">${collections.filter(item => item.group === playlistGroup).map(item => {
@@ -829,16 +860,16 @@
       </div>
       <div class="showroom-filters">
         <label class="garage-search">${icon("search")} <span>Search cars</span>
-          <input type="search" id="garage-search" value="${escapeHtml(carFilters.query)}" placeholder="Model, chassis or make" autocomplete="off">
+          <input type="search" id="garage-search" name="q" value="${escapeHtml(carFilters.query)}" placeholder="Model, chassis or make…" autocomplete="off" spellcheck="false" enterkeyhint="search">
         </label>
         <label>${icon("filter")} <span>Manufacturer</span>
-          <select id="maker-filter">
+          <select id="maker-filter" name="make">
             <option value="">All manufacturers</option>
             ${makers.map(make => `<option value="${escapeHtml(make)}" ${carFilters.make === make ? "selected" : ""}>${escapeHtml(make)}</option>`).join("")}
           </select>
         </label>
         <label>${icon("drive")} <span>Drivetrain</span>
-          <select id="drive-filter">
+          <select id="drive-filter" name="drive">
             <option value="">All drivetrains</option>
             ${drives.map(drive => `<option value="${escapeHtml(drive)}" ${carFilters.drive === drive ? "selected" : ""}>${drive === "unknown" ? "Unspecified" : escapeHtml(drive)}</option>`).join("")}
           </select>
@@ -890,8 +921,29 @@
     </details>`;
   }
 
-  function renderCarDatabase() {
+  function readDatabaseFilters(query) {
     if (!carIndex) initializeCarDatabase();
+    const params = new URLSearchParams(query);
+    databaseSearch.value = params.get("q") ?? "";
+    databaseMake.value = params.get("make") ?? "";
+    databasePlatform.value = params.get("platform")?.toUpperCase() ?? "";
+    for (const select of [databaseMake, databasePlatform]) if (select.selectedIndex < 0) select.value = "";
+    carPage = (Number.parseInt(params.get("page"), 10) || 1) - 1;
+    renderCarDatabase();
+  }
+
+  function updateDatabaseFilters(page = 0) {
+    carPage = page;
+    renderCarDatabase();
+    const params = new URLSearchParams();
+    if (databaseSearch.value) params.set("q", databaseSearch.value);
+    if (databaseMake.value) params.set("make", databaseMake.value);
+    if (databasePlatform.value) params.set("platform", databasePlatform.value.toLowerCase());
+    if (carPage > 0) params.set("page", carPage + 1);
+    replaceUrl(`#car-database${params.size ? `?${params}` : ""}`);
+  }
+
+  function renderCarDatabase() {
     const query = window.afterburnCarIndex.normalize(databaseSearch.value);
     const words = query ? query.split(" ") : [];
     const matches = [];
@@ -917,7 +969,7 @@
     databasePager.querySelector('[data-car-page="1"]').disabled = carPage === pages - 1;
   }
 
-  const garageIllustration = '<img src="assets/icons/car-icon.png" width="1536" height="1024" alt="" decoding="async">';
+  const garageIllustration = '<img src="assets/icons/car-icon.webp" width="960" height="640" alt="" decoding="async">';
 
   function carThumbnail(car) {
     const photo = carPhotos.resolve(car);
@@ -1153,7 +1205,7 @@
         </button>`).join("")}
       </div>` : ""}
     </article>
-    <div class="description-resources" aria-label="Game saves and patches">
+    <div class="description-resources" role="group" aria-label="Game saves and patches">
       ${descriptionResources(game, "Game saves", "saves", saves, "save", "save", "saves")}
       ${descriptionResources(game, "Patches & tools", "patches", patches, "patch", "patch", "patches", setup.length)}
     </div>`;
@@ -1313,7 +1365,7 @@
       detail.innerHTML = `<header class="game-heading">
           <a class="detail-back" href="#games">${icon("back")} Game library</a>
           <div class="game-heading-row">
-            <h1 id="detail-title" tabindex="-1">${escapeHtml(game.title)}</h1>
+            <h1 id="detail-title" tabindex="-1" translate="no">${escapeHtml(game.title)}</h1>
             <div class="game-heading-actions">${platformBadge(game.platform)}${favoriteButton(game)}</div>
           </div>
           ${franchise ? `<a class="text-action detail-series-link" href="#series/${franchise.id}">${escapeHtml(franchise.title)} series ${icon("arrow")}</a>` : ""}
@@ -1345,6 +1397,8 @@
   function route(focusHeading = false) {
     stopCardPreview();
     if (mediaDialog.open) mediaDialog.close();
+    const returnTop = enterHistoryEntry();
+    const placeScroll = () => window.scrollTo({ top: returnTop ?? 0, behavior: "instant" });
     const [hash, query] = location.hash.slice(1).split("?");
     const [routeName, slug, tab = "description"] = hash.split("/");
     const previousSeries = routeName === "playlists" && slug?.startsWith("series-") ? slug.slice(7) : "";
@@ -1383,37 +1437,37 @@
           <a class="action action-glass detail-source" href="#games">${icon("back")} Back to the library</a></div>`;
         document.title = "Game unavailable — Afterburn";
       }
-      if (entering) window.scrollTo({ top: 0, behavior: "instant" });
+      if (entering) placeScroll();
       return;
     }
     activeGame = null;
     if (nextPage === databasePage) {
-      renderCarDatabase();
+      readDatabaseFilters(query);
       setNav("car-database");
       document.title = "Car Database — Afterburn";
       if (pageChanged) {
         if (focusHeading) document.getElementById("car-database-title").focus({ preventScroll: true });
-        window.scrollTo({ top: 0, behavior: "instant" });
+        placeScroll();
       }
       return;
     }
     if (nextPage === playlistsPage) {
-      renderPlaylists(slug);
+      renderPlaylists(slug, query);
       setNav("playlists");
       const heading = document.getElementById("playlists-title");
       document.title = `${heading.textContent} — Afterburn Playlists`;
       if (focusHeading) heading.focus({ preventScroll: true });
-      window.scrollTo({ top: 0, behavior: "instant" });
+      placeScroll();
       return;
     }
     if (nextPage === seriesPage) {
       const item = series.find(entry => entry.id === seriesId);
-      if (previousSeries && item) history.replaceState(null, "", `#series/${item.id}`);
+      if (previousSeries && item) replaceUrl(`#series/${item.id}`);
       renderSeriesPage(item);
       setNav("home");
       document.title = `${item?.title ?? "Game series"} — Afterburn`;
       if (focusHeading) seriesPage.querySelector("h1").focus({ preventScroll: true });
-      window.scrollTo({ top: 0, behavior: "instant" });
+      placeScroll();
       return;
     }
     if (nextPage === favoritesPage) {
@@ -1421,7 +1475,7 @@
       setNav("favorites");
       if (pageChanged) {
         if (focusHeading) document.getElementById("favorites-title").focus({ preventScroll: true });
-        window.scrollTo({ top: 0, behavior: "instant" });
+        placeScroll();
       }
       return;
     }
@@ -1431,7 +1485,7 @@
       setNav("games");
       if (pageChanged) {
         if (focusHeading) document.getElementById("games-title").focus({ preventScroll: true });
-        window.scrollTo({ top: 0, behavior: "instant" });
+        placeScroll();
       }
       return;
     }
@@ -1439,7 +1493,9 @@
     document.title = "Afterburn — Arcade Racing Archive";
     setNav(hash === "platforms" ? "platforms" : "home");
     const behavior = pageChanged ? "instant" : "auto";
-    if (homeSections.includes(hash)) {
+    if (returnTop !== null) {
+      placeScroll();
+    } else if (homeSections.includes(hash)) {
       document.getElementById(hash).scrollIntoView({ behavior });
     } else if (pageChanged || hash === "home") {
       window.scrollTo({ top: 0, behavior });
@@ -1464,6 +1520,12 @@
 
   function initializeSpotlight() {
     spotlightSlide.innerHTML = spotlightGames.map(spotlightPanel).join("");
+    updateRotationButton(spotlightToggle, spotlightPlaying, "featured games");
+    spotlightToggle.addEventListener("click", () => {
+      spotlightPlaying = !spotlightPlaying;
+      updateRotationButton(spotlightToggle, spotlightPlaying, "featured games");
+      scheduleSpotlight();
+    });
     spotlightStack.innerHTML = [-2, -1, 1, 2].map(step =>
       `<button class="spotlight-side" type="button" data-spotlight-step="${step}"></button>`
     ).join("");
@@ -1486,6 +1548,10 @@
     document.addEventListener("visibilitychange", scheduleSpotlight);
     reducedMotion.addEventListener("change", () => {
       if (reducedMotion.matches) {
+        spotlightPlaying = seriesPlaying = false;
+        updateRotationButton(spotlightToggle, false, "featured games");
+        updateRotationButton(seriesToggle, false, "series rotation");
+        scheduleSeries();
         for (const animation of spotlight.getAnimations?.({ subtree: true }) ?? []) animation.cancel();
         spotlightSlide.querySelector(".spotlight-leaving")?.classList.remove("spotlight-leaving");
         for (const button of spotlightStack.children) {
@@ -1595,28 +1661,26 @@
   ].map(([count, label]) => `<div><dt>${label}</dt><dd>${count}</dd></div>`).join("");
   document.querySelector(".footer-top").addEventListener("click", () => window.scrollTo({ top: 0 }));
   databasePage.querySelector("form").addEventListener("submit", event => event.preventDefault());
-  databaseSearch.addEventListener("input", () => {
-    carPage = 0;
-    renderCarDatabase();
-  });
+  databaseSearch.addEventListener("input", () => updateDatabaseFilters());
   databasePage.addEventListener("change", event => {
     if (event.target.tagName !== "SELECT") return;
-    carPage = 0;
-    renderCarDatabase();
+    updateDatabaseFilters();
   });
   databasePage.addEventListener("click", event => {
     const page = event.target.closest("[data-car-page]");
     if (page) {
-      carPage += Number(page.dataset.carPage);
-      renderCarDatabase();
+      updateDatabaseFilters(carPage + Number(page.dataset.carPage));
       databaseList.querySelector("summary")?.focus({ preventScroll: true });
       databaseList.scrollIntoView({ block: "start" });
     }
     if (event.target.closest("[data-clear-database]")) {
       databaseSearch.value = databaseMake.value = databasePlatform.value = "";
-      renderCarDatabase();
+      updateDatabaseFilters();
       databaseSearch.focus();
     }
+  });
+  mediaDialog.addEventListener("click", event => {
+    if (event.target === mediaDialog) mediaDialog.close();
   });
   const headerMenu = document.querySelector(".header-resources");
   headerMenu.addEventListener("click", event => {
@@ -1635,6 +1699,7 @@
     if (!button) return;
     playlistGroup = button.dataset.playlistGroup;
     renderPlaylists();
+    replaceUrl(`#playlists?${new URLSearchParams({ group: playlistGroup })}`);
     [...playlistBrowser.querySelectorAll("button")].find(control => control.dataset.playlistGroup === playlistGroup)?.focus();
   });
   document.querySelector(".skip-link").addEventListener("click", event => {
@@ -1648,6 +1713,13 @@
     if (event.target.closest("input, textarea, select, [contenteditable]")) return;
     event.preventDefault();
     focusSearch();
+  });
+  history.scrollRestoration = "manual";
+  const rememberScroll = () => scrollPositions.set(historyEntry, window.scrollY);
+  window.addEventListener("scroll", rememberScroll, { passive: true });
+  document.addEventListener("click", rememberScroll, { capture: true });
+  window.addEventListener("pagehide", () => {
+    try { sessionStorage.setItem("afterburn-scroll", JSON.stringify([...scrollPositions].slice(-60))); } catch {}
   });
   window.addEventListener("hashchange", () => route(true));
   window.addEventListener("blur", stopCardPreview);

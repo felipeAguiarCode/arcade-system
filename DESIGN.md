@@ -10,7 +10,23 @@ Browsing has a distinct layout for each task. Categories use image tiles, platfo
 
 The game page groups the gallery and release data above its section links. Game information and screenshots lead the description. Two rectangular resource panels sit at the end, one for saves and one for patches and tools. The Car List uses a graphite showroom with a photo of the selected car, its credit and details and a searchable roster in cards or rows.
 
-The startup screen is a white gauge on black: a tapered needle sweeps clockwise and the ring glows behind it, after the loading dial in Gran Turismo 4. It appears once per session and respects reduced motion. Featured slides overlap during their directional transition, and the home discovery panels reveal as they enter the viewport.
+The startup screen is a white gauge on black: a tapered needle sweeps clockwise and the ring glows behind it, after the loading dial in Gran Turismo 4. It appears once per session and respects reduced motion.
+
+## Motion
+
+One gesture carries the entrances: a diagonal wipe that leans with the brand emblem. It uncovers headings, image tiles and showcase rows once, and it turns the featured slides and the series picture. Tiles that arrive together are staggered by 55 ms, up to six steps. Library cards and detail panels use a short rise.
+
+On the first visit the startup gauge hands over to the carousel: the featured game wipes in and the side covers slide out from behind it. Filters, searches and toggles redraw without an entrance. Reduced motion shows everything in place.
+
+## Front-end practices
+
+- **State in the address.** Library filters, car database filters, its page number and the playlist group live in the URL. Change it with `replaceUrl()`, which keeps the scroll entry in `history.state`.
+- **Back returns to the same place.** Each history entry stores its scroll position. Call `placeScroll()` when a route shows a page.
+- **Moving content has a pause button.** The carousel and the series rotation both do. They start paused under reduced motion.
+- **Links and controls** are at least 24 px tall, have a visible focus ring and an accessible name. External links announce the new tab.
+- **Text contrast** is at least 4.5:1. Dark panels use `--accent-soft` for links, and the paper background uses `--accent-deep`.
+- **Images** sit in boxes sized by CSS, so loading never moves the page. Use WebP for pictures and WOFF2 for fonts.
+- Review interface changes with `.agents/skills/web-design-guidelines`.
 
 ## Asset references
 
