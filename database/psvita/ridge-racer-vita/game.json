@@ -1,0 +1,44 @@
+{
+  "title": "Ridge Racer (Vita)",
+  "year": 2011,
+  "style": "Arcade drift",
+  "art": "coast",
+  "description": "Namco’s Vita release builds short sprint races around drifting, nitrous and teams.",
+  "overview": "The base release focuses on a small initial course selection. Downloadable courses and machines expanded the regional releases.",
+  "modes": [
+    "Spot Race",
+    "Time Attack",
+    "Ghost Battle",
+    "Multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Harborline 765",
+      "type": "Coastal circuit"
+    },
+    {
+      "name": "Highland Cliffs",
+      "type": "Mountain circuit"
+    },
+    {
+      "name": "Southbay Docks",
+      "type": "Dock circuit"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/12834-ridge-racer",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/12834-ridge-racer"
+}

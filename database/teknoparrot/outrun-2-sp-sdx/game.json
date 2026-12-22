@@ -1,0 +1,40 @@
+{
+  "title": "OutRun 2 SP SDX",
+  "year": 2006,
+  "style": "Arcade drift",
+  "art": "coast",
+  "description": "Sega’s deluxe OutRun 2 cabinet turns long slides and route forks into a high-speed coastal road trip.",
+  "overview": "Choose paths at the end of each stage and carry speed with controlled drifts. The SDX cabinet also supports shared driving in its two-seat setup.",
+  "modes": [
+    "OutRun Mode",
+    "Heart Attack",
+    "Time Attack",
+    "Cooperative driving"
+  ],
+  "tracks": [
+    {
+      "name": "Sunny Beach",
+      "type": "Opening stage"
+    },
+    {
+      "name": "Bay Area",
+      "type": "Highway stage"
+    },
+    {
+      "name": "Milky Way",
+      "type": "Highway stage"
+    },
+    {
+      "name": "Floral Village",
+      "type": "Road stage"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/37988-outrun-2-sp-sdx",
+  "releases": [
+    [
+      "International arcade editions",
+      "Varies by cabinet and region"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/37988-outrun-2-sp-sdx"
+}

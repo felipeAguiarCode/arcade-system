@@ -1,0 +1,15 @@
+{
+  "scope": "Four standard chassis and the hidden Practice wagon",
+  "complete": true,
+  "sources": [
+    ["Gamerch car selection index", "https://gamerch.com/shutoko-battle94/953162"],
+    ["Gamerch practice unlocks", "https://gamerch.com/shutoko-battle94/953153"]
+  ],
+  "cars": [
+    ["Nissan", "Silvia (S13)", "FR", "TYPE-K"],
+    ["Mazda", "RX-7 (FD3S)", "FR", "TYPE-X"],
+    ["Toyota", "Supra (JZA80)", "FR", "TYPE-S"],
+    ["Nissan", "Skyline GT-R (BNR32)", "AWD", "TYPE-R"],
+    ["In-game make unconfirmed", "Practice wagon", ""]
+  ]
+}

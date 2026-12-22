@@ -1,0 +1,42 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://battlegear.net/bg4tuned/index.html"
+    ]
+  ],
+  "cars": [
+    [
+      "Honda",
+      "Integra Type R (DC5)",
+      "FF"
+    ],
+    [
+      "Mazda",
+      "RX-7 Type RS",
+      "FR"
+    ],
+    [
+      "Mitsubishi",
+      "Lancer Evolution IX",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R34)",
+      "AWD"
+    ],
+    [
+      "Subaru",
+      "Impreza WRX STI",
+      "AWD"
+    ],
+    [
+      "Toyota",
+      "Sprinter Trueno (AE86)",
+      "FR"
+    ]
+  ]
+}

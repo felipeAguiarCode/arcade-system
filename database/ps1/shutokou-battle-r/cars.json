@@ -1,0 +1,14 @@
+{
+  "scope": "Japanese edition · selected entries from the car screen",
+  "complete": false,
+  "sources": [
+    ["PS1 car selection showcase", "https://www.youtube.com/watch?v=biMm_W-BUcg"]
+  ],
+  "cars": [
+    ["Mazda", "Eunos Presso", "FF"],
+    ["Nissan", "Silvia", "FR"],
+    ["Nissan", "Skyline GT-R", "AWD"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Toyota", "Supra (A80)", "FR"]
+  ]
+}

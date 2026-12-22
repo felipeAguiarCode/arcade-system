@@ -1,0 +1,44 @@
+{
+  "title": "Need for Speed: Carbon",
+  "year": 2006,
+  "style": "Street racing & canyon duels",
+  "art": "mountain",
+  "description": "Control Palmont’s districts with a crew, then settle rivalries on the canyons beyond the city.",
+  "overview": "The console edition splits cars into tuner, muscle and exotic classes. Canyon Duels use a timed chase and a defensive run on roads with steep drops.",
+  "modes": [
+    "Career",
+    "Canyon Duel",
+    "Drift",
+    "Circuit",
+    "Sprint",
+    "Speedtrap",
+    "Checkpoint",
+    "Challenge Series"
+  ],
+  "tracks": [
+    {
+      "name": "Palmont City",
+      "type": "Open city"
+    },
+    {
+      "name": "Lookout Point",
+      "type": "Canyon route"
+    },
+    {
+      "name": "Deadfall Junction",
+      "type": "Canyon route"
+    }
+  ],
+  "trackSource": "https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars"
+}

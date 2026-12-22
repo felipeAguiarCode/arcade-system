@@ -1,0 +1,72 @@
+{
+  "title": "Daytona USA 2001",
+  "year": 2000,
+  "style": "Arcade circuit",
+  "art": "circuit",
+  "description": "The Dreamcast version combines Daytona’s original circuits with additional tracks, cars and home-console modes.",
+  "overview": "Drafting and quick shifts keep the stock car moving through crowded packs. Three Seven Speedway is the quickest route into the arcade handling.",
+  "modes": [
+    "Single Race",
+    "Championship",
+    "Time Attack",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {
+      "name": "Three Seven Speedway",
+      "type": "Oval",
+      "layout": "daytona"
+    },
+    {
+      "name": "Dinosaur Canyon",
+      "type": "Road circuit",
+      "layout": "daytonacanyon"
+    },
+    {
+      "name": "Sea-Side Street Galaxy",
+      "type": "Road circuit",
+      "layout": "daytonagalaxy"
+    },
+    {
+      "name": "Desert City",
+      "type": "Road circuit",
+      "layout": "daytonadesert"
+    },
+    {
+      "name": "National Park Speedway",
+      "type": "Road circuit",
+      "layout": "daytonapark"
+    },
+    {
+      "name": "Circuit Pixie",
+      "type": "Oval",
+      "layout": "daytonapixie"
+    },
+    {
+      "name": "Rin Rin Rink",
+      "type": "Road circuit",
+      "layout": "daytonarinrin"
+    },
+    {
+      "name": "Mermaid Lake",
+      "type": "Figure-eight circuit",
+      "layout": "daytonamermaid"
+    }
+  ],
+  "trackSource": "https://backup.segakore.fr/amusementvision/products/daytona_usa2001/index.html",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/7467-daytona-usa"
+}

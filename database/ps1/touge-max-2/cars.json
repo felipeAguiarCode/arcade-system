@@ -1,0 +1,17 @@
+{
+  "scope": "Japanese edition · selected road cars and story unlock",
+  "complete": false,
+  "sources": [
+    ["Retail names and hidden-car documentation", "https://note.com/koitsu511/n/n4032055fc440"],
+    ["Story mode guide", "https://jthakbasser.xxxxxxxx.jp/touge/max2/story_2.htm"]
+  ],
+  "cars": [
+    ["Toyota", "Sprinter Trueno (AE86)", "FR", "FR.TREN"],
+    ["Mazda", "RX-7 (FD3S)", "FR", "FR.FD7"],
+    ["Honda", "NSX", "MR", "MR.NXS"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD", "4WD.32R"],
+    ["Subaru", "Impreza WRX STI", "AWD", "4WD.IMP"],
+    ["Chevrolet", "Corvette", "FR", "FR.COVET"],
+    ["Touge Max", "Robot car", "AWD", "4WD.ROBO"]
+  ]
+}

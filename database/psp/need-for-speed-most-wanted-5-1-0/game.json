@@ -1,0 +1,42 @@
+{
+  "title": "Need for Speed: Most Wanted 5-1-0",
+  "year": 2005,
+  "style": "Street racing & pursuits",
+  "art": "city",
+  "description": "Work through a handheld version of the Blacklist built around separate race events and police pursuits.",
+  "overview": "The PSP edition has circuit, sprint and lap-elimination events, alongside a Tuner Takedown mode that puts the player behind the wheel of a police car.",
+  "modes": [
+    "Career",
+    "Circuit",
+    "Sprint",
+    "Lap Knockout",
+    "Tuner Takedown",
+    "Ad hoc multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Rosewood",
+      "type": "Road course"
+    },
+    {
+      "name": "Camden Beach",
+      "type": "Road course"
+    },
+    {
+      "name": "Rockport",
+      "type": "Road course"
+    }
+  ],
+  "trackSource": "https://gamefaqs.gamespot.com/psp/927141-need-for-speed-most-wanted-5-1-0/faqs/81939",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamefaqs.gamespot.com/psp/927141-need-for-speed-most-wanted-5-1-0/faqs/81939"
+}

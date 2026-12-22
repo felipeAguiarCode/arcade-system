@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["PS1 vehicle selection showcase", "https://www.youtube.com/watch?v=SvtKFRJfxGo"]
+  ],
+  "cars": [
+    ["Central-20", "Fairlady Z", "FR"],
+    ["Esprit", "Skyline GT-R", "AWD"],
+    ["HKS Kansai", "Lancer Evolution IV", "AWD"],
+    ["Kei Office", "Silvia", "FR"],
+    ["Mazda", "Savanna RX-7", "FR"],
+    ["Mine’s", "Skyline GT-R", "AWD"]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "Japanese Dreamcast release · 19 selectable cars, excluding alternate paint schemes",
+  "complete": true,
+  "sources": [
+    [
+      "SEGA Dreamcast manual · car profiles",
+      "https://www.digitpress.com/library/manuals/dreamcast/sega_rally_2.pdf#page=10"
+    ],
+    [
+      "Japanese Dreamcast unlock and drivetrain guide",
+      "https://www.mitchy-world.jp/game/dc/guide/sr2.htm"
+    ],
+    [
+      "Japanese Dreamcast car and track guide",
+      "https://gamefaqs.gamespot.com/dreamcast/198573-sega-rally-championship-2/faqs/2679"
+    ]
+  ],
+  "cars": [
+    ["Toyota", "Corolla WRC", "AWD"],
+    ["Subaru", "Impreza WRC", "AWD"],
+    ["Ford", "Escort WRC", "AWD"],
+    ["Mitsubishi", "Lancer Evolution V", "AWD"],
+    ["Peugeot", "306 Maxi", "FF"],
+    ["Toyota", "Celica GT-Four (ST205)", "AWD"],
+    ["Lancia", "Stratos HF", "MR"],
+    ["Lancia", "Delta HF Integrale", "AWD"],
+    ["Renault", "Maxi Mégane", "FF"],
+    ["Subaru", "Impreza 555", "AWD"],
+    ["Mitsubishi", "Lancer Evolution IV", "AWD"],
+    ["Toyota", "Celica GT-Four (ST185)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution III", "AWD", "Lancer Evolution III Advan"],
+    ["Peugeot", "106 Maxi", "FF"],
+    ["Lancia", "Delta Integrale 16V", "AWD"],
+    ["Fiat", "131 Abarth Rally", "FR"],
+    ["Peugeot", "205 Turbo 16", "AWD"],
+    ["Alpine", "A110", "RR", "Alpine Renault A110"],
+    ["Lancia", "037 Rally", "MR"]
+  ]
+}

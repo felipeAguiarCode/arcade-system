@@ -1,0 +1,32 @@
+{
+  "title": "Shutokou Battle 2",
+  "year": 1995,
+  "style": "Highway Street Racing",
+  "art": "tunnel",
+  "description": "The Super Famicom sequel carries the Drift King series into a second set of highway duels.",
+  "overview": "Defeat each course’s rivals to earn tuning points, then challenge Keiichi Tsuchiya. The course selection spans expressway loops, mountain circuits and technical road courses.",
+  "modes": [
+    "Scenario",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {"name": "Loopway 1", "type": "Expressway", "layout": "snes2in"},
+    {"name": "Loopway 2", "type": "Expressway", "layout": "snes2out"},
+    {"name": "Seaside", "type": "Coastal circuit", "layout": "snes2seaside"},
+    {"name": "Circuit 1", "type": "Road circuit", "layout": "snes2circuit1"},
+    {"name": "Circuit 2", "type": "Road circuit", "layout": "snes2circuit2"},
+    {"name": "Circuit 3", "type": "Road circuit", "layout": "snes2circuit3"},
+    {"name": "Circuit 4", "type": "Road circuit", "layout": "snes2circuit4"},
+    {"name": "Winding 1", "type": "Mountain circuit", "layout": "snes2winding1"},
+    {"name": "Winding 2", "type": "Mountain circuit", "layout": "snes2winding2"},
+    {"name": "Test Course", "type": "Test circuit", "layout": "snes2test"}
+  ],
+  "trackSource": "https://gamerch.com/shutoko-battle2dk/953674",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://superfamicom.org/info/drift-king-shutokou-battle-2-tsuchiya-keiichi-and-bandou-masaaki"
+}

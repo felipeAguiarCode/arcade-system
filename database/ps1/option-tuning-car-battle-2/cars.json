@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["Japanese release and gameplay screenshots", "https://psxdatacenter.com/games/J/O/SLPS-01857.html"]
+  ],
+  "cars": [
+    ["A’PEXi", "GT-R V-Max", "AWD"],
+    ["AutoSelect", "Silvia", "FR"],
+    ["Blitz", "Supra", "FR"],
+    ["Honda", "Integra Type R", "FF"],
+    ["Mine’s", "Impreza WRX STI", "AWD"],
+    ["HKS Kansai", "Lancer Evolution V", "AWD"]
+  ]
+}

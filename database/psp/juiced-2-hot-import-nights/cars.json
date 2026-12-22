@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["PSP career and cars guide", "https://gamefaqs.gamespot.com/psp/938453-juiced-2-hot-import-nights/faqs/50311"]
+  ],
+  "cars": [
+    ["Nissan", "350Z", "FR"],
+    ["Nissan", "Silvia Spec-R (S15)", "FR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Honda", "S2000", "FR"],
+    ["Mitsubishi", "Lancer Evolution VIII GSR", "AWD"],
+    ["Chevrolet", "Camaro SS", "FR"]
+  ]
+}

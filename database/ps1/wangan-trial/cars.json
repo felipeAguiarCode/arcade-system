@@ -1,0 +1,27 @@
+{
+  "scope": "Japanese edition · documented starter and unlock cars",
+  "complete": false,
+  "sources": [
+    ["Wangan Trial Archive unlock table", "https://game.antytle.com/wangan_trial/trivia"],
+    ["Car selection showcase", "https://www.youtube.com/watch?v=HTrnOYesUkE"]
+  ],
+  "cars": [
+    ["Nissan", "Gloria", "FR", "GLORY"],
+    ["Toyota", "Celica GT-Four", "AWD", "GT-4"],
+    ["Nissan", "Fairlady Z (Z32)", "FR", "F32-Z"],
+    ["Toyota", "Chaser", "FR", "CHASE"],
+    ["Toyota", "Aristo", "FR", "ALICE"],
+    ["Toyota", "Supra (A80)", "FR", "SUPER"],
+    ["Honda", "NSX", "MR", "SNX"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD", "GT32R"],
+    ["Nissan", "Skyline GT-R (R33)", "AWD", "GT33R"],
+    ["Nissan", "Fairlady Z (S30)", "FR", "S-30 DEVIL"],
+    ["Nissan", "Skyline patrol car (R32)", "AWD", "P32R"],
+    ["Nissan", "R390 GT1", "MR", "R39-GT"],
+    ["Porsche", "911 RS", "RR", "911-RS"],
+    ["Mazda", "RX-7 (FD3S)", "FR", "FD-7"],
+    ["Mitsubishi", "GTO Twin Turbo", "AWD", "C.T.O"],
+    ["Wangan Trial", "Taxi", "", "TAXI"],
+    ["Wangan Trial", "99-TR"]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Need for Speed: Undercover",
+  "year": 2008,
+  "style": "Street racing & police pursuit",
+  "art": "city",
+  "description": "Climb the street-racing ranks in Tri-City Bay and drive unlockable pursuit cars in the PSP edition.",
+  "overview": "Career events and jobs build bounty and unlock faster vehicles. Switch between tuned imports, muscle cars and supercars for road races and police pursuits.",
+  "modes": [
+    "Career",
+    "Quick Race",
+    "Police pursuit"
+  ],
+  "tracks": [
+    {
+      "name": "Tri-City Bay",
+      "type": "City and highway race locations"
+    }
+  ],
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "United Kingdom",
+      "English"
+    ]
+  ],
+  "trackSources": [
+    [
+      "PSP release overview",
+      "https://retrocean.com/psp/need-for-speed-undercover/"
+    ],
+    [
+      "PSP gameplay showcase",
+      "https://www.youtube.com/watch?v=4ZGURm3SePw"
+    ]
+  ],
+  "source": "https://retrocean.com/psp/need-for-speed-undercover/"
+}

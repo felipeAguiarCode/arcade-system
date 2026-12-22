@@ -1,0 +1,40 @@
+{
+  "scope": "Playable models documented in the platform vehicle index and the garage reference",
+  "complete": false,
+  "sources": [
+    ["Vehicle index · playable models","https://www.igcd.net/game.php?id=1000008957&l=en"],
+    ["PSP car and rival guide","https://gamefaqs.gamespot.com/psp/924640-street-supremacy/faqs/38596"],
+    ["PSP garage showcase","https://www.youtube.com/watch?v=4PlXHm20B0U"]
+  ],
+  "cars": [
+    ["Abflug","Supra S900","FR"],
+    ["Honda","NSX (NA2)","MR"],
+    ["Mazda","MX-5 (NB)","FR","Roadster"],
+    ["Mazda","RX-7 (FC3S)","FR"],
+    ["Mazda","RX-7 (FD3S)","FR"],
+    ["Mazda","RX-8 (SE3P)","FR"],
+    ["Mitsubishi","GTO (Z15/Z16)",""],
+    ["Mitsubishi","Lancer Evolution V","AWD"],
+    ["Mitsubishi","Lancer Evolution VIII","AWD"],
+    ["Mitsubishi","Lancer Evolution VIII","AWD","Hard Weapon"],
+    ["Nissan","180SX Type-X","FR"],
+    ["Nissan","300ZX (Z32)","FR","Fairlady Z"],
+    ["Nissan","350Z (Z33)","FR","Fairlady Z"],
+    ["Nissan","Fairlady Z (S30)","FR"],
+    ["Nissan","Gloria (Y34)","FR"],
+    ["Nissan","Gloria Gran Turismo","FR"],
+    ["Nissan","Sileighty","FR"],
+    ["Nissan","Silvia (S15)","FR"],
+    ["Nissan","Silvia S14","FR"],
+    ["Nissan","Skyline GT-R R32","AWD"],
+    ["Nissan","Skyline GT-R R34","AWD"],
+    ["Subaru","Impreza WRX STI GC8","AWD"],
+    ["Subaru","Legacy B4","AWD"],
+    ["Toyota","Altezza","FR"],
+    ["Toyota","Celica GT-S","FF"],
+    ["Toyota","Crown Athlete (S180)","FR"],
+    ["Toyota","MR-S S Edition","MR"],
+    ["Toyota","Sprinter Trueno (AE86)","FR"],
+    ["Toyota","Supra (JZA80)","FR"]
+  ]
+}

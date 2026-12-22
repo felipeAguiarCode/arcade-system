@@ -1,0 +1,11 @@
+{
+  "scope": "Four selectable chassis",
+  "complete": true,
+  "sources": [["Gamerch car selection index", "https://gamerch.com/shutoko-battle2dk/953680"]],
+  "cars": [
+    ["Toyota", "Supra (JZA80)", "FR", "TYPE-S"],
+    ["Nissan", "Silvia (S14)", "FR", "TYPE-K"],
+    ["Toyota", "MR2 (SW20)", "MR", "TYPE-M"],
+    ["Nissan", "Skyline GT-R (BNR32)", "AWD", "TYPE-R"]
+  ]
+}

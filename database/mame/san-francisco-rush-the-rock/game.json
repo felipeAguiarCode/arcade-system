@@ -1,0 +1,59 @@
+{
+  "title": "San Francisco Rush: The Rock – Alcatraz Edition",
+  "year": 1997,
+  "style": "Arcade street racing & stunts",
+  "art": "city",
+  "description": "Jump San Francisco’s hills and hunt for shortcuts in Atari’s expanded arcade edition of San Francisco Rush.",
+  "overview": "The arcade cabinet has seven courses, including the Alcatraz route, and four speed classes. Hidden paths run through slopes, tunnels and elevated jumps. Linked cabinets can race together.",
+  "modes": [
+    "Arcade Race",
+    "Linked multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Golden Gate",
+      "type": "Street circuit"
+    },
+    {
+      "name": "Embarcadero",
+      "type": "Street circuit"
+    },
+    {
+      "name": "Market",
+      "type": "Street circuit"
+    },
+    {
+      "name": "The Rock",
+      "type": "Island circuit"
+    },
+    {
+      "name": "The Heights",
+      "type": "Street circuit"
+    },
+    {
+      "name": "Downtown",
+      "type": "Street circuit"
+    },
+    {
+      "name": "Sunset",
+      "type": "Street circuit"
+    }
+  ],
+  "releases": [
+    [
+      "North American arcade cabinets",
+      "English"
+    ]
+  ],
+  "trackSources": [
+    [
+      "Rush Wiki track inventory",
+      "https://sfrush.org/San_Francisco_Rush_The_Rock:_Alcatraz_Edition"
+    ],
+    [
+      "Arcade strategy guide",
+      "https://gamefaqs.gamespot.com/arcade/564204-san-francisco-rush-the-rock-alcatraz-edition/faqs/42"
+    ]
+  ],
+  "source": "https://www.mobygames.com/game/144347/san-francisco-rush-the-rock-alcatraz-edition/"
+}

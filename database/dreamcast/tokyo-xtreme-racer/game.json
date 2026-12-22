@@ -1,0 +1,37 @@
+{
+  "title": "Tokyo Xtreme Racer",
+  "year": 1999,
+  "style": "Highway Street Racing",
+  "art": "expressway",
+  "description": "Genki’s first Dreamcast Shutokou Battle sends drivers into nighttime expressway duels.",
+  "overview": "Flash your headlights to challenge rivals on the loop. Losing speed while chasing costs Spirit Points and makes navigation through traffic as important as power.",
+  "modes": [
+    "Quest",
+    "Quick Race",
+    "Time Attack",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {
+      "name": "Tokyo C1",
+      "type": "Expressway",
+      "layout": "c1"
+    }
+  ],
+  "trackSource": "https://production.traxion.gg/tokyo-xtreme-racers-convoluted-history-explained/",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://production.traxion.gg/tokyo-xtreme-racers-convoluted-history-explained/"
+}

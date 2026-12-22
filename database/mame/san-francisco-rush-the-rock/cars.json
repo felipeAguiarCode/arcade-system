@@ -1,0 +1,64 @@
+{
+  "scope": "All twelve arcade car-select entries, using their cabinet identities",
+  "complete": true,
+  "sources": [
+    [
+      "Arcade roster and classes",
+      "https://sfrush.org/San_Francisco_Rush_The_Rock:_Alcatraz_Edition"
+    ],
+    [
+      "Playable and hidden vehicles FAQ",
+      "https://gamefaqs.gamespot.com/arcade/564204-san-francisco-rush-the-rock-alcatraz-edition/faqs/42"
+    ]
+  ],
+  "cars": [
+    [
+      "Rush",
+      "BMW"
+    ],
+    [
+      "Rush",
+      "Bus"
+    ],
+    [
+      "Rush",
+      "Taxi"
+    ],
+    [
+      "Rush",
+      "Integra"
+    ],
+    [
+      "Rush",
+      "Camaro"
+    ],
+    [
+      "Rush",
+      "Viper"
+    ],
+    [
+      "Rush",
+      "Corvette"
+    ],
+    [
+      "Rush",
+      "Supra"
+    ],
+    [
+      "Rush",
+      "Bug"
+    ],
+    [
+      "Rush",
+      "Bugatti"
+    ],
+    [
+      "Rush",
+      "Concept"
+    ],
+    [
+      "Rush",
+      "Pickup"
+    ]
+  ]
+}

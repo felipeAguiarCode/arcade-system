@@ -1,0 +1,44 @@
+{
+  "title": "Sega Rally 3",
+  "year": 2008,
+  "style": "Arcade rally",
+  "art": "mountain",
+  "description": "Throw a rally car into loose-surface corners across the third Sega Rally arcade cabinet.",
+  "overview": "Championship races move through multiple surfaces with short, linked events. The Classic course revisits the Desert stage from Sega Rally Championship.",
+  "modes": [
+    "World Championship",
+    "Quick Race",
+    "Classic",
+    "Linked multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Tropical",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Canyon",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Alpine",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Lakeside",
+      "type": "Bonus rally stage"
+    },
+    {
+      "name": "Desert",
+      "type": "Classic rally stage"
+    }
+  ],
+  "trackSource": "https://wwyss.ch/Arcades_Manuals/Manuals/Arcades/Sega%20Rally%203%20TWIN%20Manual.pdf",
+  "releases": [
+    [
+      "International cabinets",
+      "English"
+    ]
+  ],
+  "source": "https://wwyss.ch/Arcades_Manuals/Manuals/Arcades/Sega%20Rally%203%20TWIN%20Manual.pdf"
+}

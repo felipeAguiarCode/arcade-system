@@ -1,0 +1,32 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://gamesdb.launchbox-app.com/games/details/12834-ridge-racer"
+    ]
+  ],
+  "cars": [
+    [
+      "Kamata",
+      "Fiera"
+    ],
+    [
+      "Terrazi",
+      "Dignistar"
+    ],
+    [
+      "Danver",
+      "Bayonet"
+    ],
+    [
+      "Soldat",
+      "Raggio"
+    ],
+    [
+      "Assoluto",
+      "Fatalita"
+    ]
+  ]
+}

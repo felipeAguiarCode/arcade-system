@@ -1,0 +1,47 @@
+{
+  "scope": "31 stock models across North American and PAL editions, 29 per edition",
+  "complete": true,
+  "sources": [
+    [
+      "Underground 2 roster by region",
+      "https://needforspeedunderground2.org/cars/"
+    ],
+    [
+      "GameFAQs PlayStation 2 guide",
+      "https://gamefaqs.gamespot.com/ps2/920467-need-for-speed-underground-2/faqs/33703"
+    ]
+  ],
+  "cars": [
+    ["Acura", "RSX Type-S", "FF"],
+    ["Audi", "A3 3.2 quattro", "AWD"],
+    ["Audi", "TT 3.2 quattro (8N)", "AWD"],
+    ["Cadillac", "Escalade (GMT800)", "AWD"],
+    ["Ford", "Focus ZX3 (Gen. 1)", "FF"],
+    ["Ford", "Mustang GT (2005)", "FR"],
+    ["Honda", "Civic Si (EM1)", "FF"],
+    ["Hummer", "H2", "AWD"],
+    ["Hyundai", "Tiburon GT V6", "FF"],
+    ["Infiniti", "G35", "FR"],
+    ["Lexus", "IS 300", "FR"],
+    ["Lincoln", "Navigator", "AWD"],
+    ["Mazda", "MX-5 (1999)", "FR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mazda", "RX-8 (2004)", "FR"],
+    ["Mitsubishi", "3000GT VR-4", "AWD"],
+    ["Mitsubishi", "Eclipse GSX (D33A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VIII", "AWD"],
+    ["Nissan", "240SX SE (S13)", "FR"],
+    ["Nissan", "350Z (Z33)", "FR"],
+    ["Nissan", "Sentra SE-R Spec V", "FF"],
+    ["Nissan", "Skyline GT-R V-Spec (R34)", "AWD"],
+    ["Peugeot", "106 S16", "FF"],
+    ["Peugeot", "206 S16", "FF"],
+    ["Pontiac", "GTO (2004)", "FR"],
+    ["Subaru", "Impreza WRX STi (2004)", "AWD"],
+    ["Toyota", "Celica GT-S", "FF"],
+    ["Toyota", "Corolla GT-S (AE86)", "FR"],
+    ["Toyota", "Supra (A80)", "FR"],
+    ["Opel", "Corsa 1.8 (Vauxhall in UK)", "FF"],
+    ["Volkswagen", "Golf GTI 1.8T (Mk4)", "FF"]
+  ]
+}

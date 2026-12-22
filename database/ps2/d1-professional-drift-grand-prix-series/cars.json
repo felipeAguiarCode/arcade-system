@@ -1,0 +1,12 @@
+{
+  "scope": "",
+  "complete": false,
+  "sources": [],
+  "cars": [
+    ["A’PEXi", "RX-7 D1GP", "FR"],
+    ["HKS", "Silvia D1GP", "FR"],
+    ["C-West", "RX-7 D1GP", "FR"],
+    ["Kei Office", "Silvia D1GP", "FR"],
+    ["Honda", "S2000 D1GP", "FR"]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Ridge Racer (Arcade)",
+  "year": 1993,
+  "style": "Arcade drift",
+  "art": "coast",
+  "description": "Namco’s original Ridge Racer arcade cabinet is built around high-speed turning and one compact mountain-and-coast course network.",
+  "overview": "Difficulty selections expand the layout or change the challenge. The PlayStation port later added a larger selection of playable cars.",
+  "modes": [
+    "Arcade race",
+    "Time Trial"
+  ],
+  "tracks": [
+    {
+      "name": "Short Course",
+      "type": "Road circuit"
+    },
+    {
+      "name": "Long Course",
+      "type": "Road circuit"
+    }
+  ],
+  "trackSource": "https://www.arcade-museum.com/Videogame/ridge-racer",
+  "releases": [
+    [
+      "International arcade editions",
+      "Varies by cabinet and region"
+    ]
+  ],
+  "source": "https://www.arcade-museum.com/Videogame/ridge-racer"
+}

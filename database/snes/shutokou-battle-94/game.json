@@ -1,0 +1,30 @@
+{
+  "title": "Shutokou Battle ’94",
+  "year": 1994,
+  "style": "Highway Street Racing",
+  "art": "expressway",
+  "description": "The first Drift King Shutokou Battle brings highway rivalries to the Super Famicom.",
+  "overview": "Genki builds its early expressway game around one-on-one racing and the Drift King partnership with Keiichi Tsuchiya and Masaaki Bando.",
+  "modes": [
+    "Scenario",
+    "Practice",
+    "Two-player racing",
+    "Gymkhana Course Edit"
+  ],
+  "tracks": [
+    {"name": "Loopway Inner", "type": "Expressway", "layout": "snes94in"},
+    {"name": "Loopway Outer", "type": "Expressway", "layout": "snes94out"},
+    {"name": "Winding", "type": "Mountain circuit", "layout": "snes94winding"},
+    {"name": "Gymkhana", "type": "Cone course", "layout": "snes94gymkhana"},
+    {"name": "Circuit", "type": "Road circuit", "layout": "snes94circuit"},
+    {"name": "Test Course", "type": "Test circuit", "layout": "snes94test"}
+  ],
+  "trackSource": "https://gamerch.com/shutoko-battle94/953190",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://jensma.de/snes/?id=SHVC-94"
+}

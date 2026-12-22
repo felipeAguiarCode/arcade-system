@@ -1,0 +1,96 @@
+{
+  "title": "Wangan Midnight Maximum Tune 6",
+  "year": 2018,
+  "style": "Highway Street Racing",
+  "art": "tunnel",
+  "description": "Tune road cars through manga-inspired highway battles in the sixth main Maximum Tune cabinet.",
+  "overview": "Story races improve the car, while Time Attack lets you practice a route without traffic from other players. The Shuto Expressway branches reward finding fast exits and setting up lane changes early.",
+  "modes": [
+    "Story",
+    "Local Versus Battle",
+    "Online Ghost Versus Battle",
+    "Time Attack"
+  ],
+  "tracks": [
+    {
+      "name": "C1",
+      "type": "Expressway",
+      "layout": "c1"
+    },
+    {
+      "name": "Yaesu Line",
+      "type": "Expressway",
+      "layout": "yaesu"
+    },
+    {
+      "name": "New Belt Line",
+      "type": "Expressway",
+      "layout": "belt"
+    },
+    {
+      "name": "Wangan Line",
+      "type": "Expressway",
+      "layout": "wangan"
+    },
+    {
+      "name": "Yokohane Line",
+      "type": "Expressway",
+      "layout": "yokohane"
+    },
+    {
+      "name": "Minato Mirai",
+      "type": "Expressway",
+      "layout": "minato"
+    },
+    {
+      "name": "Nagoya Expressway Loop",
+      "type": "Expressway",
+      "layout": "nagoya"
+    },
+    {
+      "name": "Hanshin Expressway Loop",
+      "type": "Expressway",
+      "layout": "osaka"
+    },
+    {
+      "name": "Fukuoka Urban Expressway",
+      "type": "Expressway",
+      "layout": "fukuoka"
+    },
+    {
+      "name": "Hakone",
+      "type": "Mountain route",
+      "layout": "hakonemax"
+    },
+    {
+      "name": "Mt. Taikan",
+      "type": "Mountain route",
+      "layout": "taikan"
+    },
+    {
+      "name": "Hiroshima Expressway",
+      "type": "Expressway"
+    },
+    {
+      "name": "Kobe",
+      "type": "Expressway"
+    },
+    {
+      "name": "Metro Highway · Tokyo",
+      "type": "Expressway",
+      "layout": "metrotokyo"
+    }
+  ],
+  "trackSource": "https://wanganmaxi-official.com/wanganmaxi6/en/system/course/",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "International cabinets",
+      "English"
+    ]
+  ],
+  "source": "https://wanganmaxi-official.com/wanganmaxi6/en/"
+}

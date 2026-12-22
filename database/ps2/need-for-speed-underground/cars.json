@@ -1,0 +1,36 @@
+{
+  "scope": "20 distinct playable models in Underground mode",
+  "complete": true,
+  "sources": [
+    [
+      "Underground car table",
+      "https://nfsu.cc/blog/en/need-for-speed-underground-car-list.html"
+    ],
+    [
+      "GameFAQs PlayStation 2 guide",
+      "https://gamefaqs.gamespot.com/ps2/914761-need-for-speed-underground/faqs/27045"
+    ]
+  ],
+  "cars": [
+    ["Volkswagen", "Golf GTI 2.0L", "FF"],
+    ["Ford", "Focus ZX3", "FF"],
+    ["Mazda", "MX-5 Miata", "FR"],
+    ["Dodge", "Neon", "FF"],
+    ["Honda", "Civic Si Coupe", "FF"],
+    ["Peugeot", "206", "FF"],
+    ["Toyota", "Celica GT-S", "FF"],
+    ["Mitsubishi", "Eclipse GSX", "AWD"],
+    ["Mazda", "RX-7", "FR"],
+    ["Toyota", "Supra", "FR"],
+    ["Honda", "S2000", "FR"],
+    ["Acura", "RSX Type-S", "FF"],
+    ["Subaru", "Impreza 2.5 RS", "AWD"],
+    ["Mitsubishi", "Lancer ES", "FF"],
+    ["Acura", "Integra Type-R", "FF"],
+    ["Hyundai", "Tiburon GT V6", "FF"],
+    ["Nissan", "350Z", "FR"],
+    ["Nissan", "Sentra SE-R Spec V", "FF"],
+    ["Nissan", "240SX SE", "FR"],
+    ["Nissan", "Skyline R34 GTR", "AWD"]
+  ]
+}

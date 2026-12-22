@@ -1,0 +1,39 @@
+{
+  "scope": "23 stock base models in the PS2 roster; special editions excluded",
+  "complete": true,
+  "sources": [
+    [
+      "NFSAddons stock car table",
+      "https://www.nfsaddons.com/game-info/nfshp2/"
+    ],
+    [
+      "PlayStation 2 roster and unlocks",
+      "https://nfs.fandom.com/wiki/Need_for_Speed:_Hot_Pursuit_2/Cars_(PlayStation_2)"
+    ]
+  ],
+  "cars": [
+    ["Aston Martin","V12 Vanquish","FR"],
+    ["BMW","M5","FR"],
+    ["BMW","Z8","FR"],
+    ["Chevrolet","Corvette Z06","FR"],
+    ["Dodge","Viper GTS","FR"],
+    ["Ferrari","360 Modena","MR"],
+    ["Ferrari","550 Barchetta Pininfarina","FR"],
+    ["Ferrari","F50","MR"],
+    ["Ford","Mustang SVT Cobra R","FR"],
+    ["Ford","TS50","FR"],
+    ["HSV","Coupé GTS","FR"],
+    ["Jaguar","XKR","FR"],
+    ["Lamborghini","Diablo 6.0","AWD"],
+    ["Lamborghini","Murciélago","AWD"],
+    ["Lotus","Elise","MR"],
+    ["McLaren","F1","MR"],
+    ["McLaren","F1 LM","MR"],
+    ["Mercedes-Benz","CL 55 AMG","FR"],
+    ["Mercedes-Benz","CLK GTR","MR"],
+    ["Opel","Speedster","MR"],
+    ["Porsche","911 Turbo","AWD"],
+    ["Porsche","Carrera GT Concept","MR"],
+    ["Vauxhall","VX220","MR"]
+  ]
+}

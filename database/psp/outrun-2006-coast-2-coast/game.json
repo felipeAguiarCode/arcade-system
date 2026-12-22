@@ -1,0 +1,61 @@
+{
+  "title": "OutRun 2006: Coast 2 Coast",
+  "year": 2006,
+  "style": "Arcade checkpoint & drift",
+  "art": "coast",
+  "description": "Take licensed Ferraris through branching checkpoint routes and earn OutRun Miles in the Coast 2 Coast challenges.",
+  "overview": "Classic OutRun mode follows the branching arcade routes. Heart Attack adds passenger requests, while Time Attack gives you a clear road to compare driving lines and times.",
+  "modes": [
+    "Coast 2 Coast",
+    "OutRun",
+    "Heart Attack",
+    "Time Attack",
+    "Ad hoc multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Sunny Beach",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Bay Area",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Alpine",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Milky Way",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Floral Village",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Giant Statues",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Palm Beach",
+      "type": "Checkpoint stage"
+    },
+    {
+      "name": "Volcano",
+      "type": "Checkpoint stage"
+    }
+  ],
+  "trackSource": "https://www.gamesdatabase.org/Media/SYSTEM/Sony_PSP/Manual/formated/Out_Run_2006-_Coast_2_Coast_-_Sega.pdf",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://www.gamesdatabase.org/Media/SYSTEM/Sony_PSP/Manual/formated/Out_Run_2006-_Coast_2_Coast_-_Sega.pdf"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Japanese PS2 edition · stock cars and featured character cars",
+  "complete": false,
+  "sources": [
+    ["PS2 stock and character car guide", "https://gamefaqs.gamespot.com/ps2/547234-wangan-midnight/faqs/21019"]
+  ],
+  "cars": [
+    ["Mazda", "Savanna RX-7 Infini (FC3S)", "FR"],
+    ["Mazda", "RX-7 Type RS (FD3S)", "FR"],
+    ["Mitsubishi", "Lancer Evolution V GSR (CP9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VII GSR (CT9A)", "AWD"],
+    ["Nissan", "Skyline GT-R (BNR32)", "AWD"],
+    ["Nissan", "Skyline GT-R V-Spec (BCNR33)", "AWD"],
+    ["Nissan", "Skyline GT-R M-Spec / V-Spec II (BNR34)", "AWD"],
+    ["Nissan", "Silvia Spec-R (S15)", "FR"],
+    ["Subaru", "Impreza WRX STi Version VI (GC8)", "AWD"],
+    ["Subaru", "Impreza WRX STi (GDB)", "AWD"],
+    ["Toyota", "Supra RZ (JZA80)", "FR"],
+    ["Nissan", "Fairlady Z (S30)", "FR", "Devil Z"],
+    ["RUF", "RCT", "RR", "Blackbird"]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "R4: Ridge Racer Type 4",
+  "year": 1998,
+  "style": "Arcade circuit & drift",
+  "art": "circuit",
+  "description": "Race for one of four teams in Namco’s Real Racing Roots Grand Prix and earn new cars with different handling.",
+  "overview": "Teams set the difficulty and manufacturers determine your handling style. Progress through the Grand Prix to unlock new cars, including separate grip and drift designs across the four makes.",
+  "modes": [
+    "Grand Prix",
+    "Time Attack",
+    "Versus",
+    "Extra Trial"
+  ],
+  "tracks": [
+    {
+      "name": "Helter Skelter",
+      "type": "Circuit"
+    },
+    {
+      "name": "Wonderhill",
+      "type": "Circuit"
+    },
+    {
+      "name": "Edge of the Earth",
+      "type": "Circuit"
+    },
+    {
+      "name": "Out of Blue",
+      "type": "Circuit"
+    },
+    {
+      "name": "Phantomile",
+      "type": "Circuit"
+    },
+    {
+      "name": "Brightest Nite",
+      "type": "Circuit"
+    },
+    {
+      "name": "Heaven and Hell",
+      "type": "Circuit"
+    },
+    {
+      "name": "Shooting Hoops",
+      "type": "Circuit"
+    }
+  ],
+  "trackSource": "https://secure.cdn.us.playstation.com/manuals/classic/games/r4-ridge-racer-type-4-manual-en.pdf",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://secure.cdn.us.playstation.com/manuals/classic/games/r4-ridge-racer-type-4-manual-en.pdf"
+}

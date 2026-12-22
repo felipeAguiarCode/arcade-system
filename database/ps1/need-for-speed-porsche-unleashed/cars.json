@@ -1,0 +1,391 @@
+{
+  "scope": "North American PlayStation vehicle data · identified Porsche models",
+  "complete": false,
+  "sources": [
+    [
+      "PlayStation vehicle-data reference",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/needforspeedporscheunleashed/actionreplay/carmodifiercodes/"
+    ],
+    [
+      "PlayStation model walkthrough",
+      "https://www.youtube.com/watch?v=1aVzVTl9fZM"
+    ]
+  ],
+  "cars": [
+    [
+      "Porsche",
+      "924 Coupe '76",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "924 5 Coupe '86",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "924 Turbo Coupe '81",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "924 Carrera GT Coupe '81",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "550 A Spyder '56",
+      "MR"
+    ],
+    [
+      "Porsche",
+      "550 Panamericana Spyder '46",
+      "MR"
+    ],
+    [
+      "Porsche",
+      "928 Coupe '78",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "928 5 Coupe '85",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "928 GT5 Coupe '92",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (993) Cabriolet '94",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (993) Cabriolet '95",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (993) Coupe '94",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (993) Coupe '95",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera RS (993) Coupe '95",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (993) Targa '96",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo 3.6 (993) Coupe '95",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera S 3.6 (993) Coupe '97",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 45(993) Coupe '96",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 GT2 (993) Coupe '98",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo (930) Coupe '76",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo 3.3 (930) Coupe '78",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "914 1.7 Roadster '70",
+      ""
+    ],
+    [
+      "Porsche",
+      "356 No. 1 Roadster '48",
+      "MR"
+    ],
+    [
+      "Porsche",
+      "917K Short Tail Coupe '70",
+      ""
+    ],
+    [
+      "Porsche",
+      "911 GT1 (Race) Coupe '98",
+      "MR"
+    ],
+    [
+      "Porsche",
+      "959 Coupe '87",
+      ""
+    ],
+    [
+      "Porsche",
+      "944 Turbo Cabriolet '91",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "944 52 Cabriolet '89",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "944 Turbo Coupe '90",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "944 52 Coupe '89",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "944 5 Coupe '87",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "944 Coupe '82",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (996) Cabriolet '00",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (996) Cabriolet '00",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera (996) Coupe '00",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (996) Coupe '00",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 GT3 (996) Coupe '99",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "968 Cabriolet '92",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "968 Coupe '92",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "968 C5 Coupe '92",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo S Coupe '93",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Coupe '65",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Coupe '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 S Coupe '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 S 2.4 Coupe '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera RS Coupe '73",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Targa '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 S Targa '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 S 2.4 Targa '67",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 S 2.4 Coupe '72",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "Boxter Roadster '00",
+      ""
+    ],
+    [
+      "Porsche",
+      "Boxter 5 Roadster '00",
+      ""
+    ],
+    [
+      "Porsche",
+      "911 Carrera 2 (964) Cabriolet '90",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (964) Cabriolet '90",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 2 (964) Speedster '93",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 2 (964) Coupe '90",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera RS (964) Coupe '92",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (964) Coupe '89",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 2 (964) Targa '90",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera 4 (964) Targa '90",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Turbo 3.3 (964) Coupe '91",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo S (964) Coupe '92",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Carrera RS 3.8 (964) Coupe '93",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo 3.6 (964) Coupe '93",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo (996) Coupe '00",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 GT2 (Race) Coupe '97",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 GT3 (Race) Coupe '98",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 1100 Coupe '50",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 1100 Cabriolet '50",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 A 1300 Coupe '56",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 A 1600 Cabriolet '56",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 A 1600 Super Speedster '56",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 B 1600 Coupe '62",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 B 1600 Super Cabriolet '62",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "356 B 1600 Super 90 Roadster '62",
+      "RR"
+    ]
+  ]
+}

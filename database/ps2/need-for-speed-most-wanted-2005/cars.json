@@ -1,0 +1,51 @@
+{
+  "scope": "Standard career cars and documented bonus models, including Black Edition additions",
+  "complete": false,
+  "sources": [
+    [
+      "Most Wanted career and bonus vehicle guide",
+      "https://nfsmwo.com/en-us/guides/nfs-most-wanted-2005-car-list"
+    ]
+  ],
+  "cars": [
+    ["Chevrolet", "Cobalt SS", "FF"],
+    ["Fiat", "Punto", "FF"],
+    ["Lexus", "IS300", "FR"],
+    ["Volkswagen", "Golf GTI", "FF"],
+    ["Audi", "A3 3.2 quattro", "AWD"],
+    ["Audi", "TT 3.2 quattro", "AWD"],
+    ["Audi", "A4 3.2 FSI quattro", "AWD"],
+    ["Mitsubishi", "Eclipse", "FF"],
+    ["Renault", "Clio V6", "MR"],
+    ["Toyota", "Supra", "FR"],
+    ["Cadillac", "CTS", "FR"],
+    ["Ford", "Mustang GT", "FR"],
+    ["Mazda", "RX-8", "FR"],
+    ["Mercedes-Benz", "SL 500", "FR"],
+    ["Mitsubishi", "Lancer Evolution VIII", "AWD"],
+    ["Pontiac", "GTO", "FR"],
+    ["Porsche", "Cayman S", "MR"],
+    ["Vauxhall", "Monaro VXR", "FR"],
+    ["Mazda", "RX-7", "FR"],
+    ["Subaru", "Impreza WRX STi", "AWD"],
+    ["Lotus", "Elise", "MR"],
+    ["Mercedes-Benz", "CLK 500", "FR"],
+    ["Aston Martin", "DB9", "FR"],
+    ["Porsche", "911 Carrera S (997)", "RR"],
+    ["Dodge", "Viper SRT10", "FR"],
+    ["Lamborghini", "Gallardo", "AWD"],
+    ["Chevrolet", "Corvette C6", "FR"],
+    ["Porsche", "911 Turbo S (996)", "AWD"],
+    ["Lamborghini", "Murciélago", "AWD"],
+    ["Ford", "GT", "MR"],
+    ["Porsche", "Carrera GT", "MR"],
+    ["Mercedes-Benz", "SLR McLaren", "FR"],
+    ["BMW", "M3 GTR", "FR"],
+    ["Chevrolet", "Corvette C6.R", "FR"],
+    ["Mercedes-Benz", "SL 65 AMG", "FR"],
+    ["Porsche", "911 GT2 (996)", "RR"],
+    ["Ford", "GT (Castrol Syntec)", "MR"],
+    ["BMW", "M3 GTR road version", "FR"],
+    ["Chevrolet", "Camaro SS", "FR"]
+  ]
+}

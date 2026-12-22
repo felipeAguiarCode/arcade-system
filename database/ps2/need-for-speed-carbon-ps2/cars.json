@@ -1,0 +1,62 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars"
+    ]
+  ],
+  "cars": [
+    [
+      "BMW",
+      "M3 GTR",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Camaro SS",
+      "FR"
+    ],
+    [
+      "Dodge",
+      "Challenger R/T",
+      "FR"
+    ],
+    [
+      "Ford",
+      "Mustang GT",
+      "FR"
+    ],
+    [
+      "Lamborghini",
+      "Murciélago",
+      "AWD"
+    ],
+    [
+      "Mazda",
+      "RX-7",
+      "FR"
+    ],
+    [
+      "Mitsubishi",
+      "Lancer Evolution IX",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R34)",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Turbo",
+      "AWD"
+    ],
+    [
+      "Toyota",
+      "Supra",
+      "FR"
+    ]
+  ]
+}

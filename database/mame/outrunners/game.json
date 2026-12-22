@@ -1,0 +1,30 @@
+{
+  "title": "OutRunners",
+  "year": 1993,
+  "style": "Arcade checkpoint",
+  "art": "coast",
+  "description": "A two-player Out Run arcade follow-up with multiple vehicle types and branching international stages.",
+  "overview": "Each route starts from a shared opening stretch, then branches into different scenery. The car lineup trades speed against stability and acceleration.",
+  "modes": [
+    "Arcade route run",
+    "Linked versus"
+  ],
+  "tracks": [
+    {
+      "name": "Eastern Route",
+      "type": "Branching highway"
+    },
+    {
+      "name": "Western Route",
+      "type": "Branching highway"
+    }
+  ],
+  "trackSource": "https://www.arcade-museum.com/Videogame/out-runners",
+  "releases": [
+    [
+      "International arcade editions",
+      "Varies by cabinet and region"
+    ]
+  ],
+  "source": "https://www.arcade-museum.com/Videogame/out-runners"
+}

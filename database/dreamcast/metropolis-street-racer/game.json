@@ -1,0 +1,40 @@
+{
+  "title": "Metropolis Street Racer",
+  "year": 2000,
+  "style": "Urban circuit",
+  "art": "city",
+  "description": "Bizarre Creations turns short city routes into a test of stylish, clean driving as well as speed.",
+  "overview": "Kudos from races and controlled slides unlock the campaign’s chapters. London, Tokyo and San Francisco each offer multiple street layouts.",
+  "modes": [
+    "Street Racing",
+    "Time Attack",
+    "Quick Race",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {
+      "name": "London",
+      "type": "Street routes"
+    },
+    {
+      "name": "Tokyo",
+      "type": "Street routes"
+    },
+    {
+      "name": "San Francisco",
+      "type": "Street routes"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/10194-msr-metropolis-street-racer",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/10194-msr-metropolis-street-racer"
+}

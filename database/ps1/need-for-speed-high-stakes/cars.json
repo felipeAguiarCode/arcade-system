@@ -1,0 +1,156 @@
+{
+  "scope": "PlayStation road cars and distinct pursuit and tournament variants · regional exclusives included",
+  "complete": false,
+  "sources": [
+    [
+      "PlayStation vehicle index",
+      "https://www.igcd.net/game.php?id=1000018446&l=en"
+    ],
+    [
+      "PS1 racing and unlock guide",
+      "https://gamefaqs.gamespot.com/ps/198117-need-for-speed-high-stakes/faqs/11803"
+    ]
+  ],
+  "cars": [
+    [
+      "Aston Martin",
+      "DB7",
+      "FR"
+    ],
+    [
+      "BMW",
+      "M5 (E39)",
+      "FR"
+    ],
+    [
+      "BMW",
+      "M5 (E39) Pursuit",
+      "FR"
+    ],
+    [
+      "BMW",
+      "Z3",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Camaro Z28",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Caprice Pursuit",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Corvette (C5)",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Corvette (C5) Pursuit",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Corvette (C5) Pro Cup",
+      "FR"
+    ],
+    [
+      "Ferrari",
+      "550 Maranello",
+      "FR"
+    ],
+    [
+      "Ferrari",
+      "F50",
+      "MR"
+    ],
+    [
+      "Ford",
+      "V8 Coupe",
+      "FR",
+      "Titan"
+    ],
+    [
+      "Ford",
+      "Falcon XR8 (AU)",
+      "FR"
+    ],
+    [
+      "Holden",
+      "Commodore V8 Supercar (VT)",
+      "FR"
+    ],
+    [
+      "HSV",
+      "GTS (VT)",
+      "FR"
+    ],
+    [
+      "Jaguar",
+      "XKR",
+      "FR"
+    ],
+    [
+      "Lamborghini",
+      "Diablo SV",
+      "MR"
+    ],
+    [
+      "Lamborghini",
+      "Diablo SV Pursuit",
+      "MR"
+    ],
+    [
+      "Need for Speed",
+      "Phantom"
+    ],
+    [
+      "McLaren",
+      "F1 GTR",
+      "MR"
+    ],
+    [
+      "Mercedes-Benz",
+      "CLK-GTR",
+      "MR"
+    ],
+    [
+      "Mercedes-Benz",
+      "SLK 230",
+      "FR"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R34)",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R34) Pro Cup",
+      "AWD"
+    ],
+    [
+      "Pontiac",
+      "Firebird Trans Am",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "911 Turbo (993)",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Turbo (993) Pursuit",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Turbo (993) Pro Cup",
+      "AWD"
+    ]
+  ]
+}

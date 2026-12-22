@@ -1,0 +1,84 @@
+{
+  "title": "Need for Speed: High Stakes",
+  "year": 1999,
+  "style": "Street racing & police pursuit",
+  "art": "coast",
+  "description": "Race sports cars for cash or pink slips, then switch to Hot Pursuit to evade the police or drive a pursuit car.",
+  "overview": "The PlayStation edition is also known as Road Challenge. Tournament wins fund new cars and repairs, and High Stakes races put a car on the line. Road courses run through villages, forests and coastal scenery, with reverse, weather and night options.",
+  "modes": [
+    "Career",
+    "High Stakes",
+    "Tournament",
+    "Hot Pursuit",
+    "Single Race",
+    "Time Trial",
+    "Split-screen"
+  ],
+  "tracks": [
+    {
+      "name": "Celtic Ruins",
+      "type": "Road course"
+    },
+    {
+      "name": "Landstrasse",
+      "type": "Road course"
+    },
+    {
+      "name": "Dolphin Cove",
+      "type": "Road course"
+    },
+    {
+      "name": "Kindiak Park",
+      "type": "Road course"
+    },
+    {
+      "name": "Route Adonf",
+      "type": "Road course"
+    },
+    {
+      "name": "Durham Road",
+      "type": "Road course"
+    },
+    {
+      "name": "Snowy Ridge",
+      "type": "Road course"
+    },
+    {
+      "name": "Raceway 1",
+      "type": "Circuit"
+    },
+    {
+      "name": "Raceway 2",
+      "type": "Circuit"
+    },
+    {
+      "name": "Raceway 3",
+      "type": "Circuit"
+    }
+  ],
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "United Kingdom · Road Challenge",
+      "English"
+    ],
+    [
+      "Japan · High Stakes",
+      "Japanese"
+    ]
+  ],
+  "trackSources": [
+    [
+      "PS1 time-trial course index",
+      "https://www.speedrun.com/nfs4psx/levels"
+    ],
+    [
+      "PS1 all-course gameplay",
+      "https://www.youtube.com/watch?v=-_dH7kqi8bI"
+    ]
+  ],
+  "source": "https://www.igcd.net/game.php?id=1000018446&l=en"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Top Gear 2",
+  "year": 1993,
+  "style": "Arcade circuit",
+  "art": "circuit",
+  "description": "A globe-spanning 16-bit arcade racer with nitrous and car upgrades between races.",
+  "overview": "The championship visits road courses across several countries. Damage, weather and upgrade choices shape the later rounds.",
+  "modes": [
+    "Championship",
+    "Two-player split-screen"
+  ],
+  "tracks": [
+    {
+      "name": "Ayers Rock",
+      "type": "Road circuit"
+    },
+    {
+      "name": "London",
+      "type": "Street race"
+    },
+    {
+      "name": "Paris",
+      "type": "Street race"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/2101-top-gear-2",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/2101-top-gear-2"
+}

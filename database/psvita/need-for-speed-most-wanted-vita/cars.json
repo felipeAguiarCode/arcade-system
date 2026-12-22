@@ -1,0 +1,57 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://gamesdb.launchbox-app.com/games/details/12129-need-for-speed-most-wanted"
+    ]
+  ],
+  "cars": [
+    [
+      "Ariel",
+      "Atom 500 V8",
+      "MR"
+    ],
+    [
+      "Audi",
+      "R8 GT Spyder",
+      "AWD"
+    ],
+    [
+      "BMW",
+      "M3 Coupé",
+      "FR"
+    ],
+    [
+      "Bugatti",
+      "Veyron Super Sport",
+      "AWD"
+    ],
+    [
+      "Ford",
+      "GT",
+      "MR"
+    ],
+    [
+      "Lamborghini",
+      "Aventador LP 700-4",
+      "AWD"
+    ],
+    [
+      "McLaren",
+      "MP4-12C",
+      "MR"
+    ],
+    [
+      "Nissan",
+      "GT-R Egoist",
+      "AWD"
+    ],
+    [
+      "Porsche",
+      "911 Carrera S",
+      "RR"
+    ]
+  ]
+}

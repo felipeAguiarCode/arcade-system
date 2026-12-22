@@ -1,0 +1,13 @@
+{
+  "scope": "",
+  "complete": false,
+  "sources": [],
+  "cars": [
+    ["Mazda", "Savanna RX-7 (FC3S)", "FR"],
+    ["Nissan", "180SX", "FR"],
+    ["Nissan", "Silvia (S13)", "FR"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD"],
+    ["Toyota", "Corolla Levin (AE86)", "FR"],
+    ["Toyota", "Soarer", "FR"]
+  ]
+}

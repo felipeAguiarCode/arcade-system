@@ -1,0 +1,36 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://burnout.fandom.com/wiki/Vehicles_(Burnout_3)"
+    ]
+  ],
+  "cars": [
+    [
+      "Burnout",
+      "Compact Type 1"
+    ],
+    [
+      "Burnout",
+      "Muscle Type 1"
+    ],
+    [
+      "Burnout",
+      "Coupe Type 1"
+    ],
+    [
+      "Burnout",
+      "Super Type 1"
+    ],
+    [
+      "Burnout",
+      "Sports Type 1"
+    ],
+    [
+      "Burnout",
+      "Custom Coupe"
+    ]
+  ]
+}

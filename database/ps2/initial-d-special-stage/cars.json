@@ -1,0 +1,41 @@
+{
+  "scope": "Japanese PS2 edition",
+  "complete": true,
+  "sources": [
+    ["Special Stage car guide", "https://guides.r21.li/books/initial-d-special-stage/page/what-car-to-choose"]
+  ],
+  "cars": [
+    ["Toyota", "Sprinter Trueno 3door GT-APEX (AE86)", "FR"],
+    ["Toyota", "Corolla Levin GT-APEX (AE86)", "FR"],
+    ["Toyota", "Corolla Levin SR (AE85)", "FR"],
+    ["Toyota", "MR2 G-Limited (SW20)", "MR"],
+    ["Toyota", "MR-S S-Edition (ZZW30)", "MR"],
+    ["Toyota", "Altezza RS200 Z Edition (SXE10)", "FR"],
+    ["Toyota", "Celica GT-Four (ST205)", "AWD"],
+    ["Nissan", "Skyline GT-R V-Spec II (BNR32)", "AWD"],
+    ["Nissan", "Skyline GT-R V-Spec II (BNR34)", "AWD"],
+    ["Nissan", "Skyline 25GT Turbo (ER34)", "FR"],
+    ["Nissan", "Silvia K's (S13)", "FR"],
+    ["Nissan", "Silvia Q's (S14)", "FR"],
+    ["Nissan", "Silvia K's Aero (S14)", "FR"],
+    ["Nissan", "Silvia Spec-R (S15)", "FR"],
+    ["Nissan", "180SX Type X (RPS13)", "FR"],
+    ["Nissan", "SilEighty (RPS13)", "FR"],
+    ["Honda", "Civic Type R (EK9)", "FF"],
+    ["Honda", "Civic SiR-II (EG6)", "FF"],
+    ["Honda", "Integra Type R (DC2)", "FF"],
+    ["Honda", "S2000 (AP1)", "FR"],
+    ["Mitsubishi", "Lancer Evolution III GSR (CE9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution IV RS (CN9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VII GSR (CT9A)", "AWD"],
+    ["Mazda", "ɛ̃fini RX-7 Type R (FD3S)", "FR"],
+    ["Mazda", "RX-7 Spirit R Type A (FD3S)", "FR"],
+    ["Mazda", "Savanna RX-7 ∞ III (FC3S)", "FR"],
+    ["Mazda", "Eunos Roadster (NA6CE)", "FR"],
+    ["Mazda", "Roadster RS (NB8C)", "FR"],
+    ["Subaru", "Impreza WRX STi Sedan Type R Version VI (GC8G)", "AWD"],
+    ["Subaru", "Impreza WRX STi (GDBA)", "AWD"],
+    ["Subaru", "Impreza WRX STi Coupe Type R Version V (GC8F)", "AWD"],
+    ["Suzuki", "Cappuccino (EA11R)", "FR"]
+  ]
+}

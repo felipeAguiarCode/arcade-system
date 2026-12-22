@@ -1,0 +1,28 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://gamesdb.launchbox-app.com/games/details/7467-daytona-usa"
+    ]
+  ],
+  "cars": [
+    [
+      "Daytona",
+      "Hornet"
+    ],
+    [
+      "Daytona",
+      "Grasshopper"
+    ],
+    [
+      "Daytona",
+      "Falcon"
+    ],
+    [
+      "Daytona",
+      "Lightning"
+    ]
+  ]
+}

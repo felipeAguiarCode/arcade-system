@@ -1,0 +1,33 @@
+{
+  "title": "Chase H.Q.",
+  "year": 1988,
+  "style": "Arcade pursuit",
+  "art": "city",
+  "description": "Taito’s cabinet sends a police sports car into timed highway pursuits.",
+  "overview": "First catch the suspect through traffic, then stop the getaway car by making contact. Every stage changes the target and road conditions.",
+  "modes": [
+    "Arcade pursuit"
+  ],
+  "tracks": [
+    {
+      "name": "Stage 1",
+      "type": "Pursuit route"
+    },
+    {
+      "name": "Stage 2",
+      "type": "Pursuit route"
+    },
+    {
+      "name": "Stage 3",
+      "type": "Pursuit route"
+    }
+  ],
+  "trackSource": "https://www.arcade-museum.com/Videogame/chase-h-q",
+  "releases": [
+    [
+      "International arcade editions",
+      "Varies by cabinet and region"
+    ]
+  ],
+  "source": "https://www.arcade-museum.com/Videogame/chase-h-q"
+}

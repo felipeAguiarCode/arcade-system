@@ -1,0 +1,42 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://gamesdb.launchbox-app.com/games/details/12835-asphalt-injection"
+    ]
+  ],
+  "cars": [
+    [
+      "Audi",
+      "R8",
+      "AWD"
+    ],
+    [
+      "Bugatti",
+      "Veyron",
+      "AWD"
+    ],
+    [
+      "Ferrari",
+      "458 Italia",
+      "MR"
+    ],
+    [
+      "Lamborghini",
+      "Gallardo",
+      "AWD"
+    ],
+    [
+      "McLaren",
+      "MP4-12C",
+      "MR"
+    ],
+    [
+      "Nissan",
+      "GT-R (R35)",
+      "AWD"
+    ]
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "scope": "Publisher-listed roster and confirmed secret cars",
+  "complete": false,
+  "sources": [
+    [
+      "Bandai Namco official vehicle index",
+      "https://bandainamco-am.co.jp/am/english/aa/wanganmaxi3dxplus/car/"
+    ],
+    [
+      "Bandai Namco secret car FAQ",
+      "https://bandainamco-am.co.jp/am/english/aa/wanganmaxi3dxplus/faq/n.php"
+    ]
+  ],
+  "cars": [
+    ["Mazda", "MX-5 (NCEC)", "FR"],
+    ["Mazda", "Speed 6 (GG3P)", "AWD"],
+    ["Mazda", "RX-8 (SE3P)", "FR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mazda", "Savanna RX-7 (FC3S)", "FR"],
+    ["Mazda", "Eunos Cosmo (JCESE)", "FR"],
+    ["Mitsubishi", "Lancer Evolution X (CZ4A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution IX MR (CT9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VIII MR (CT9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VI (CP9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution V (CP9A)", "AWD"],
+    ["Mitsubishi", "Lancer Evolution III (CE9A)", "AWD"],
+    ["Mitsubishi", "GTO (Z16A)", "AWD"],
+    ["Nissan", "GT-R (R35)", "AWD"],
+    ["Nissan", "Skyline GT-R (KPGC10)", "FR"],
+    ["Nissan", "Fairlady Z (Z34)", "FR"],
+    ["Nissan", "Skyline GT-R (BNR34)", "AWD"],
+    ["Nissan", "Skyline GT-R (BCNR33)", "AWD"],
+    ["Nissan", "Skyline GT-R (BNR32)", "AWD"],
+    ["Nissan", "Fairlady Z (Z33)", "FR"],
+    ["Nissan", "Fairlady Z (Z32)", "FR"],
+    ["Nissan", "Fairlady Z (Z31)", "FR"],
+    ["Nissan", "Fairlady Z (S30)", "FR"],
+    ["Nissan", "Silvia (S15)", "FR"],
+    ["Nissan", "180SX (RPS13)", "FR"],
+    ["Subaru", "Impreza WRX STI (GRB)", "AWD"],
+    ["Subaru", "Impreza WRX STI (GDB-F)", "AWD"],
+    ["Subaru", "Impreza WRX STi (GDB-C)", "AWD"],
+    ["Subaru", "Impreza WRX STi VersionVI (GC8)", "AWD"],
+    ["Subaru", "Legacy B4 (BL5)", "AWD"],
+    ["Subaru", "Alcyone SVX (CXD)", "AWD"],
+    ["Toyota", "Supra (JZA80)", "FR"],
+    ["Toyota", "Supra (JZA70)", "FR"],
+    ["Toyota", "MR2 (SW20)", "MR"],
+    ["Toyota", "Chaser (JZX100)", "FR"],
+    ["Toyota", "Aristo [JZS161]", "FR"],
+    ["Toyota", "Celsior [UCF10]", "FR"],
+    ["Subaru", "R2", "AWD", "Secret car"],
+    ["Toyota", "Corolla Sedan G", "FF", "Secret car"],
+    ["Toyota", "Hiace Wagon", "FR", "Secret car"]
+  ]
+}

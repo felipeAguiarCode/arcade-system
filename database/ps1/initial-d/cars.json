@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["Initial D series archive by game", "https://akihabara.site/initiald-games-history/"]
+  ],
+  "cars": [
+    ["Toyota", "Sprinter Trueno (AE86)", "FR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mazda", "Savanna RX-7 (FC3S)", "FR"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD"],
+    ["Nissan", "Sileighty", "FR"],
+    ["Mitsubishi", "Lancer Evolution III", "AWD"]
+  ]
+}

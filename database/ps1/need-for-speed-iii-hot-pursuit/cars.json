@@ -1,0 +1,21 @@
+{
+  "scope": "Nine raceable models in the PlayStation guide",
+  "complete": true,
+  "sources": [
+    [
+      "PlayStation car and track guide",
+      "https://gamefaqs.gamespot.com/ps/198115-need-for-speed-iii-hot-pursuit/faqs/18096"
+    ]
+  ],
+  "cars": [
+    ["Chevrolet","Corvette C5","FR"],
+    ["Lamborghini","Countach","MR"],
+    ["Ferrari","F355 F1","MR"],
+    ["Italdesign","Nazca C2","MR"],
+    ["Ferrari","550 Maranello","FR"],
+    ["Lamborghini","Diablo SV","MR"],
+    ["Jaguar","XJR-15","MR"],
+    ["Mercedes-Benz","CLK GTR","MR"],
+    ["Need for Speed","El Niño",""]
+  ]
+}

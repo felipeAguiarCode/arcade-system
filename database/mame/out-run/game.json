@@ -1,0 +1,33 @@
+{
+  "title": "Out Run",
+  "year": 1986,
+  "style": "Arcade checkpoint",
+  "art": "coast",
+  "description": "Sega’s original Out Run sends a red convertible along a branching highway against the clock.",
+  "overview": "Choose a fork at each checkpoint to move through different scenery and toward one of five ends. Traffic, braking and route choice do most of the work.",
+  "modes": [
+    "Arcade route run"
+  ],
+  "tracks": [
+    {
+      "name": "Coconut Beach",
+      "type": "Opening stage"
+    },
+    {
+      "name": "Gateway",
+      "type": "Branching stage"
+    },
+    {
+      "name": "Devil’s Canyon",
+      "type": "Branching stage"
+    }
+  ],
+  "trackSource": "https://www.arcade-museum.com/Videogame/out-run",
+  "releases": [
+    [
+      "International arcade editions",
+      "Varies by cabinet and region"
+    ]
+  ],
+  "source": "https://www.arcade-museum.com/Videogame/out-run"
+}

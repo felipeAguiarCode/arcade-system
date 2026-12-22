@@ -1,0 +1,108 @@
+{
+  "title": "Wangan Midnight Maximum Tune 5",
+  "year": 2014,
+  "style": "Highway Street Racing",
+  "art": "expressway",
+  "description": "Race rivals and save a tuned build across long Japanese expressway courses in the fifth Maximum Tune.",
+  "overview": "The cabinet’s battle courses pair sustained speed with lane changes and tight intersections. Route direction matters because braking points and exits change.",
+  "modes": [
+    "Story",
+    "Versus",
+    "Ghost Battle",
+    "Time Attack"
+  ],
+  "tracks": [
+    {
+      "name": "C1 Inner / Outer",
+      "type": "Expressway",
+      "layout": "c1"
+    },
+    {
+      "name": "Yaesu Line",
+      "type": "Expressway",
+      "layout": "yaesu"
+    },
+    {
+      "name": "New Belt Line",
+      "type": "Expressway",
+      "layout": "belt"
+    },
+    {
+      "name": "Wangan Line",
+      "type": "Expressway",
+      "layout": "wangan"
+    },
+    {
+      "name": "Yokohane Line",
+      "type": "Expressway",
+      "layout": "yokohane"
+    },
+    {
+      "name": "Yokohama Minato Mirai",
+      "type": "Expressway",
+      "layout": "minato"
+    },
+    {
+      "name": "Hanshin Expressway Loop",
+      "type": "Expressway",
+      "layout": "osaka"
+    },
+    {
+      "name": "Nagoya Expressway Loop",
+      "type": "Expressway",
+      "layout": "nagoya"
+    },
+    {
+      "name": "Fukuoka Urban Expressway",
+      "type": "Expressway",
+      "layout": "fukuoka"
+    },
+    {
+      "name": "Hakone",
+      "type": "Mountain route",
+      "layout": "hakonemax"
+    },
+    {
+      "name": "Mt. Taikan",
+      "type": "Mountain route",
+      "layout": "taikan"
+    },
+    {
+      "name": "Route 3 / Route 4",
+      "type": "Expressway · Japanese edition",
+      "layout": "shibuya"
+    },
+    {
+      "name": "Route 5 / Yamate Tunnel",
+      "type": "Expressway · Japanese edition",
+      "layout": "yamate"
+    },
+    {
+      "name": "Metropolitan Expressway · Tokyo",
+      "type": "Expressway",
+      "layout": "metrotokyo"
+    },
+    {
+      "name": "Metropolitan Expressway · Kanagawa",
+      "type": "Expressway",
+      "layout": "metrokanagawa"
+    },
+    {
+      "name": "Metropolitan Expressway · Sub-center",
+      "type": "Expressway · Japanese edition",
+      "layout": "metrosubcenter"
+    }
+  ],
+  "trackSource": "https://wanganmaxi-official.com/wanganmaxi5/jp/system/course/",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North American arcade edition",
+      "English"
+    ]
+  ],
+  "source": "https://wanganmaxi-official.com/wanganmaxi5/en/"
+}

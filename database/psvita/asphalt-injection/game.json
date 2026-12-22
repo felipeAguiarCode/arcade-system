@@ -1,0 +1,43 @@
+{
+  "title": "Asphalt: Injection",
+  "year": 2011,
+  "style": "Arcade street racing",
+  "art": "city",
+  "description": "A Vita launch-era Asphalt entry with licensed cars, urban routes and a progression ladder of race events.",
+  "overview": "Nitro management and avoiding traffic matter on its short, densely packed race routes. The handheld release includes both solo progression and multiplayer.",
+  "modes": [
+    "Career",
+    "Quick Race",
+    "Multiplayer"
+  ],
+  "tracks": [
+    {
+      "name": "Los Angeles",
+      "type": "Street route"
+    },
+    {
+      "name": "Shanghai",
+      "type": "Street route"
+    },
+    {
+      "name": "Tokyo",
+      "type": "Street route"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/12835-asphalt-injection",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://collected.games/catalog/games/asphalt-injection/"
+}

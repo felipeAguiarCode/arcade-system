@@ -1,0 +1,31 @@
+{
+  "scope": "15 Ferrari model families; body styles and OutRun upgrades grouped",
+  "complete": true,
+  "sources": [
+    [
+      "Ferrari roster appendix",
+      "https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=5930"
+    ],
+    [
+      "Sega PSP manual",
+      "https://www.gamesdatabase.org/Media/SYSTEM/Sony_PSP/Manual/formated/Out_Run_2006-_Coast_2_Coast_-_Sega.pdf"
+    ]
+  ],
+  "cars": [
+    ["Ferrari","Dino 246 GTS","MR"],
+    ["Ferrari","365 GTS/4 Daytona","FR"],
+    ["Ferrari","F50","MR"],
+    ["Ferrari","360 Spider","MR"],
+    ["Ferrari","F355 Spider","MR"],
+    ["Ferrari","Superamerica","FR"],
+    ["Ferrari","Testarossa","MR"],
+    ["Ferrari","288 GTO","MR"],
+    ["Ferrari","328 GTS","MR"],
+    ["Ferrari","250 GTO","FR"],
+    ["Ferrari","512 BB","MR"],
+    ["Ferrari","F40","MR"],
+    ["Ferrari","550 Barchetta","FR"],
+    ["Ferrari","F430 / F430 Spider","MR"],
+    ["Ferrari","Enzo","MR"]
+  ]
+}

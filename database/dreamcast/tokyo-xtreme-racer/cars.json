@@ -1,0 +1,37 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://production.traxion.gg/tokyo-xtreme-racers-convoluted-history-explained/"
+    ]
+  ],
+  "cars": [
+    [
+      "Toyota",
+      "Sprinter Trueno (AE86)",
+      "FR"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R33)",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "Silvia (S14)",
+      "FR"
+    ],
+    [
+      "Mazda",
+      "RX-7 (FD3S)",
+      "FR"
+    ],
+    [
+      "Mitsubishi",
+      "GTO",
+      "AWD"
+    ]
+  ]
+}

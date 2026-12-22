@@ -1,0 +1,16 @@
+{
+  "scope": "Selectable vehicles",
+  "complete": true,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://www.arcade-museum.com/Videogame/ridge-racer"
+    ]
+  ],
+  "cars": [
+    [
+      "Ridge Racer",
+      "Player race car"
+    ]
+  ]
+}

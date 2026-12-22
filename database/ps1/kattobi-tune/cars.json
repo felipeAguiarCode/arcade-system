@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["PS1 vehicle selection showcase", "https://www.youtube.com/watch?v=4IxUXZteHi0"]
+  ],
+  "cars": [
+    ["Nissan", "Fairlady Z (S30)", "FR", "Doda Type-S30"],
+    ["Honda", "NSX", "MR", "Doda Type-NA1"],
+    ["Garage Saurus", "Skyline GT-R (R33)", "AWD", "Saurus Type-33"],
+    ["JUN", "Super Lemon RII Skyline GT-R", "AWD"],
+    ["Mazda", "RX-7", "FR"],
+    ["Mazda", "Eunos Roadster", "FR", "Doda Type-SC"]
+  ]
+}

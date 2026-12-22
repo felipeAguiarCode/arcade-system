@@ -1,0 +1,14 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["North American game manual", "https://www.videogamemanual.com/PS2/D1-%20Professional%20Drift%20Grand%20Prix%20Series%20%28USA%29.pdf#page=12"]
+  ],
+  "cars": [
+    ["A’PEXi", "RX-7 D1GP", "FR"],
+    ["C-West", "RX-7 D1GP", "FR"],
+    ["Honda", "S2000 D1GP", "FR"],
+    ["Nissan", "Silvia (S15)", "FR"],
+    ["Toyota", "Sprinter Trueno (AE86)", "FR"]
+  ]
+}

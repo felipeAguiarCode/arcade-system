@@ -1,0 +1,20 @@
+{
+  "scope": "Japanese edition · selected road cars and tuner entries",
+  "complete": false,
+  "sources": [
+    ["Car and tuner selection showcase", "https://www.youtube.com/watch?v=a68dtmOATTY"],
+    ["Spec-R car-model research", "https://jeevesgb.github.io/pages/option/specr.html"]
+  ],
+  "cars": [
+    ["Amuse", "S2000", "FR", "AP1"],
+    ["Honda", "Integra Type R", "FF", "DC2"],
+    ["JUN", "Silvia", "FR", "S15"],
+    ["JUN", "Impreza WRX STI", "AWD", "GC8"],
+    ["Mine’s", "Skyline GT-R", "AWD", "BNR34"],
+    ["Mine’s", "Lancer Evolution VI", "AWD", "CP9A-VI"],
+    ["Toyota", "MR2 (SW20)", "MR"],
+    ["Toyota", "Supra (JZA80)", "FR"],
+    ["Nissan", "Skyline GT-R (BCNR33)", "AWD"],
+    ["Mazda", "RX-7 (FD3S)", "FR"]
+  ]
+}

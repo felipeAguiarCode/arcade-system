@@ -1,0 +1,49 @@
+{
+  "title": "Need for Speed: Hot Pursuit 2",
+  "year": 2002,
+  "style": "Arcade pursuit",
+  "art": "coast",
+  "description": "Race supercars across public roads or take a police car and stop the field in EA Black Box’s PlayStation 2 edition.",
+  "overview": "The Hot Pursuit and World Racing event trees structure progression. Police use roadblocks, spike strips and helicopters, and the PlayStation 2 release has its own handling and event selection.",
+  "modes": [
+    "Hot Pursuit",
+    "World Racing",
+    "Single Challenge",
+    "Be the Cop",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {
+      "name": "Tropical Circuit",
+      "type": "Road course"
+    },
+    {
+      "name": "Coastal Parklands",
+      "type": "Road course"
+    },
+    {
+      "name": "Ancient Ruins",
+      "type": "Road course"
+    },
+    {
+      "name": "Alpine Trail",
+      "type": "Road course"
+    }
+  ],
+  "trackSource": "https://gamefaqs.gamespot.com/ps2/538175-need-for-speed-hot-pursuit-2/faqs/81957/introduction",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamefaqs.gamespot.com/ps2/538175-need-for-speed-hot-pursuit-2/faqs/81957/introduction"
+}

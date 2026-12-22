@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeeee7">
+  <meta name="description" content="Explore arcade racing by series, platform and driving style. Find car lists, course maps, saves and emulator tools.">
+  <title>Afterburn — Arcade Racing Archive</title>
+  <link rel="icon" href="assets/afterburn.png" type="image/png">
+  <link rel="stylesheet" href=".design-system/styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="archive.css">
+  <script src="database/catalog.js" defer></script>
+  <script src="games.js" defer></script>
+  <script src="data/vehicle-manufacturers.js" defer></script>
+  <script src="data/game-editions.js" defer></script>
+  <script src="data/discovery.js" defer></script>
+  <script src="data/track-layouts.js" defer></script>
+  <script src="data/game-details.js" defer></script>
+  <script src="media.js" defer></script>
+  <script src="data/expansion-media.js" defer></script>
+  <script src="resources.js" defer></script>
+  <script src="data/car-database.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body class="archive">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-route" viewBox="0 0 24 24"><path d="M4 18h4l3-12 4 12h5"/><circle cx="4" cy="18" r="1.7"/><circle cx="20" cy="18" r="1.7"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2 20 7-15 4 8 3-5 6 12H2Zm5-11 2 2 2-2"/></symbol>
+    <symbol id="i-drift" viewBox="0 0 24 24"><path d="M2 19c4 0 5-7 9-7h3m4 0h4m-9-4 4 4-4 4M2 14c3 0 3-7 7-7h8"/></symbol>
+    <symbol id="i-stopwatch" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M12 5V2m-2 0h4m3 5 2-2m-7 4v4l2 2"/></symbol>
+    <symbol id="i-playlist" viewBox="0 0 24 24"><path d="M3 5h16M3 10h16M3 15h8m-8 5h6m6-6 6 3.5-6 3.5v-7Z"/></symbol>
+    <symbol id="i-series" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Zm-9 9 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></symbol>
+    <symbol id="i-arcade" viewBox="0 0 24 24"><path d="M8 3h8l2 3v6l2 3v6H4v-6l2-3V6l2-3Zm0 4h8v5H8zm0 9h2m5 0h1m-7 2h4"/></symbol>
+    <symbol id="i-teknoparrot" viewBox="0 0 24 24"><path d="M4 21V11a7 7 0 0 1 7-7h3a6 6 0 0 1 6 6v4l-5-2v2a5 5 0 0 1-5 5H7m2-11 2-2m4 3h.1M4 21l6-6"/></symbol>
+    <symbol id="i-snes" viewBox="0 0 24 24"><path d="M8 8h8a5 5 0 1 1-2.5 9h-3A5 5 0 1 1 8 8Zm-1 3v4m-2-2h4m7 0h.1m2-2h.1m2 2h.1m-2 2h.1"/></symbol>
+    <symbol id="i-dreamcast" viewBox="0 0 24 24"><path d="M11.5 20C5 20 2.8 15 4 10.5 5 6.7 8 4 12.8 4c4.5 0 7.2 3 7.2 6.8a6.5 6.5 0 0 1-6.6 6.6c-3 0-4.6-1.9-4.6-4.1s1.4-3.7 3.9-3.7c1.5 0 2.6 1 2.6 2.4"/></symbol>
+    <symbol id="i-ps" viewBox="0 0 24 24"><path d="M10 3.5v14.8l3 1.4V7.2L16 8v5l2.5-.9v-2.9c0-1.9-1.1-3.3-2.9-3.9L10 3.5ZM8 15l-4 1.4c-1.5.5-1.6 1.5 0 2l4.3 1.4M15 16l2.7-.9 3.1 1.1c1.4.5 1.3 1.4 0 1.9l-5.8 2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-finish" viewBox="0 0 24 24"><path d="M5 21V4h14v11H5m4-11v11m5-11v11M5 9.5h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6 6-6-6 6-6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/><path d="m6.3 6.3 2.2 2.2m7 7 2.2 2.2"/></symbol>
+    <symbol id="i-console" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M3 11h18m-9 3h4m2.5 0h.1M6 14h3"/></symbol>
+    <symbol id="i-handheld" viewBox="0 0 24 24"><rect x="2.5" y="6.5" width="19" height="11" rx="3"/><path d="M8 9.5h8v5H8zm-2.7 1v3m-1.5-1.5h3m11.7-1h.1m.8 2h.1"/></symbol>
+    <symbol id="i-vita" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4.5"/><path d="M8.5 8.5h7v7h-7zM4 10h2m-1-1v2m14-1h.1"/><circle cx="5.2" cy="14.5" r="1"/><circle cx="18.8" cy="14.5" r="1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.3 15.3 4.2 4.2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7 7h10c2.4 0 3.4 1.6 4 4l.8 3.7a2.6 2.6 0 0 1-4.3 2.5l-3.2-2.9H9.7l-3.2 2.9a2.6 2.6 0 0 1-4.3-2.5L3 11c.6-2.4 1.6-4 4-4Zm.5 2.5v5m-2.5-2.5h5m6-1h.01m2 2h.01"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-6 9 5 15-1v10c-6 6-10-5-15 1m5-11v10m5-8v10M5 10c5-6 9 5 15-1"/></symbol>
+    <symbol id="i-garage" viewBox="0 0 24 24"><path d="M5 16v3m14-3v3M3 12l2-1 2-5h10l2 5 2 1v4H3Zm2-1h14M6 14h1m10 0h1"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h4m4 0h8M4 12h9m4 0h3M4 18h3m4 0h9M8 3v6m5 0v6m-6 0v6"/></symbol>
+    <symbol id="i-road" viewBox="0 0 24 24"><path d="m3 20 4-16m14 16L17 4m-5 16v-3m0-3v-3m0-3V5"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 4h13l3 3v13H4zM8 4v6h8V4m-8 16v-6h8v6"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M19.5 3.5a5.5 5.5 0 0 0-7 7L4 19l1 1 8.5-8.5a5.5 5.5 0 0 0 7-7l-3.7 3.7-2-2z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v10h14V10m-9 10v-6h4v6"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><rect x="6" y="3" width="14" height="15" rx="1"/><path d="M3 6v15h14M9 7h8m-8 4h8m-8 4h5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14M6 9h3m-3 4h3m6-4h3m-3 4h3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4m8-4v4m-8 7h2m4 0h2m-8 3h2"/></symbol>
+    <symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="4" width="4" height="6" rx="1"/><rect x="17" y="4" width="4" height="6" rx="1"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/><path d="M7 7h10m-10 10h10M12 7v10"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8l-7-8Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m4 17 5-4 3 2 4-5 5 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="i-patch" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8Zm0 10 9-5m-9 5-9-5m9 5v8M7 6l9 5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.7 5.3a5 5 0 0 0-7.1 0L12 6.9l-1.6-1.6a5 5 0 1 0-7.1 7.1L12 21l8.7-8.6a5 5 0 0 0 0-7.1Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.8 2 4 13h7.1L10.2 22 20 11h-7.1l.9-9Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+  <div class="boot-screen" id="boot-screen" aria-hidden="true" hidden>
+    <svg class="boot-clock" viewBox="0 0 100 100">
+      <circle class="boot-clock-face" cx="50" cy="50" r="38"/>
+      <path class="boot-clock-ticks" d="M50 12v6m38 32h-6M50 88v-6M12 50h6"/>
+      <path class="boot-clock-hand" d="M50 60V24"/>
+      <circle cx="50" cy="50" r="3" fill="currentColor"/>
+    </svg>
+  </div>
+  <script src="boot.js"></script>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app-frame">
+    <header class="app-header">
+      <a class="app-brand" href="#home" aria-label="Afterburn home">
+        <span class="brand-emblem"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+        <span>Afterburn</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#games">Games</a>
+        <a href="#car-database">Car Database</a>
+        <a href="#playlists">Playlists</a>
+        <a href="#platforms">Platforms</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-favorites" href="#favorites" aria-label="Favorites"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span class="nav-count" id="favorites-count" aria-hidden="true" hidden></span></a>
+        <details class="header-resources"><summary aria-label="Resources"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></summary>
+          <div><a href="#tips">Driving tips</a><a href="#game-series">Game series</a></div>
+        </details>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <main id="main-content" tabindex="-1">
+        <div id="archive-home">
+          <h1 class="sr-only">Afterburn</h1>
+          <section class="spotlight" aria-label="Featured game carousel">
+            <div class="spotlight-deck" id="spotlight-deck">
+              <div class="spotlight-stack" id="spotlight-stack"></div>
+              <div class="spotlight-slide" id="spotlight-slide"></div>
+            </div>
+            <div class="spotlight-controls">
+              <div class="spotlight-dots" id="spotlight-dots" role="group" aria-label="Select a featured game"></div>
+              <div class="spotlight-arrows">
+                <button class="round-control" type="button" data-spotlight-step="-1" aria-label="Previous featured game"><svg class="icon" aria-hidden="true"><use href="#i-back"></use></svg></button>
+                <button class="round-control" type="button" data-spotlight-step="1" aria-label="Next featured game"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="archive-section" id="categories" aria-labelledby="categories-title">
+            <header class="shelf-heading" data-reveal="rise"><h2 id="categories-title">Explore by category</h2><a class="text-action" href="#playlists">All playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <div class="category-rail" id="category-rail"></div>
+          </section>
+          <section class="archive-section" id="series" aria-labelledby="series-title">
+            <header class="shelf-heading">
+              <h2 id="series-title">Game series</h2>
+              <div class="series-heading-actions">
+                <a class="text-action" href="#game-series">All series <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <button class="round-control cycle-control" id="series-toggle" type="button" aria-label="Pause series rotation">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pause"></use></svg>
+                </button>
+              </div>
+            </header>
+            <div class="series-picker" id="series-picker" role="group" aria-label="Choose a game series"></div>
+            <div class="series-feature" id="series-feature" data-reveal="panel"></div>
+          </section>
+          <section class="archive-section" id="platforms" aria-labelledby="platforms-title">
+            <header class="shelf-heading" data-reveal="rise"><h2 id="platforms-title">Explore by platform</h2><a class="text-action" href="#games">Full library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <div class="platform-grid" id="platform-grid"></div>
+          </section>
+          <section class="archive-section" id="featured" aria-labelledby="featured-title">
+            <header class="shelf-heading">
+              <h2 id="featured-title">Explore the collection</h2>
+              <a class="text-action" href="#games">View all <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            </header>
+            <div class="shelf-filters" id="shelf-filters" role="group" aria-label="Filter the collection by platform"></div>
+            <div class="game-grid featured-grid" id="featured-grid"></div>
+          </section>
+          <section class="archive-section" id="playlist-shelf" aria-labelledby="playlist-shelf-title">
+            <header class="shelf-heading" data-reveal="rise"><h2 id="playlist-shelf-title">Playlists</h2><a class="text-action" href="#playlists">Browse playlists <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+            <div class="playlist-feature" id="playlist-feature"></div>
+          </section>
+          <section class="archive-section" id="tips" aria-labelledby="tips-title">
+            <header class="shelf-heading"><h2 id="tips-title">Driving tips</h2></header>
+            <div class="tips-grid" id="tip-grid"></div>
+          </section>
+        </div>
+
+        <section class="library-page" id="games-page" aria-labelledby="games-title" hidden>
+          <header class="page-heading library-heading">
+            <div><h1 id="games-title" tabindex="-1">Game library</h1><p class="results-count" id="results-count" role="status"></p></div>
+          </header>
+          <form class="library-controls" id="library-controls" role="search" aria-label="Filter the game library">
+            <div class="library-query"><label for="game-search">Search games</label><span class="library-search">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input id="game-search" type="search" placeholder="Title, year or keyword" autocomplete="off">
+              <button id="clear-search" type="button" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+              <kbd id="search-shortcut" aria-hidden="true">/</kbd>
+            </span></div>
+            <label><span>Platform</span><select id="library-platform"></select></label>
+            <label><span>Publisher</span><select id="library-publisher"></select></label>
+            <div class="library-tag-control"><span id="library-tag-label">Hashtags</span>
+              <details class="library-tags" id="library-tags">
+                <summary aria-labelledby="library-tag-label library-tag-summary"><span id="library-tag-summary">All hashtags</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></summary>
+                <fieldset id="library-tag-options"><legend class="sr-only">Match every selected hashtag</legend></fieldset>
+              </details>
+            </div>
+            <button class="text-action reset-library" type="button" id="reset-library" hidden>Clear filters</button>
+            <div id="library-active-tags" class="library-active-tags" hidden></div>
+          </form>
+          <div class="game-grid" id="game-grid"></div>
+        </section>
+
+        <section class="series-page" id="series-page" aria-label="Game series" hidden></section>
+
+        <section class="library-page database-page" id="car-database-page" aria-labelledby="car-database-title" hidden>
+          <header class="page-heading">
+            <div><h1 id="car-database-title" tabindex="-1">Car Database</h1><p id="database-summary"></p></div>
+          </header>
+          <form class="database-controls" role="search" aria-label="Filter the car database">
+            <label class="database-query"><span>Search cars</span><span class="library-search"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input id="database-search" type="search" placeholder="Model, chassis code or make" autocomplete="off"></span></label>
+            <label><span id="database-make-label">Manufacturer</span><select id="database-make" aria-labelledby="database-make-label"><option value="">All manufacturers</option></select></label>
+            <label><span id="database-platform-label">Platform</span><select id="database-platform" aria-labelledby="database-platform-label"><option value="">All platforms</option></select></label>
+          </form>
+          <div class="database-index">
+            <header class="database-index-heading"><h2>Vehicles</h2><p id="database-results" role="status"></p></header>
+            <div id="database-cars"></div>
+            <nav class="database-pagination" aria-label="Car database pages" hidden>
+              <button class="round-control" type="button" data-car-page="-1" aria-label="Previous cars"><svg class="icon" aria-hidden="true"><use href="#i-back"></use></svg></button>
+              <span id="database-page-number"></span>
+              <button class="round-control" type="button" data-car-page="1" aria-label="Next cars"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </nav>
+          </div>
+        </section>
+
+        <section class="library-page" id="playlists-page" aria-labelledby="playlists-title" hidden>
+          <header class="page-heading"><h1 id="playlists-title" tabindex="-1">Playlists</h1></header>
+          <div class="playlist-browser" id="playlist-browser"></div>
+        </section>
+
+        <section class="library-page" id="favorites-page" aria-labelledby="favorites-title" hidden>
+          <header class="page-heading"><div><h1 id="favorites-title" tabindex="-1">Favorites</h1><p id="favorite-summary"></p></div><a class="text-action" href="#games">Browse library <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></header>
+          <div class="game-grid" id="favorite-grid"></div>
+        </section>
+
+        <div class="detail-page" id="game-detail" hidden></div>
+        <noscript><p class="empty-state">Enable JavaScript to browse the archive.</p></noscript>
+
+        <footer class="archive-footer">
+          <span>Afterburn · Independent arcade racing archive</span>
+          <nav aria-label="Archive resources"><a href="#tips">Driving tips</a><a href="#game-series">Game series</a></nav>
+          <button class="footer-top" type="button">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up-right"></use></svg></button>
+        </footer>
+      </main>
+    </div>
+  </div>
+  <dialog class="media-dialog" id="media-dialog" aria-label="Game screenshot">
+    <form method="dialog"><button class="round-control" type="submit" aria-label="Close screenshot" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></form>
+  </dialog>
+</body>
+</html>

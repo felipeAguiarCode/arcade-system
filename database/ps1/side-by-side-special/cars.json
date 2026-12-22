@@ -1,0 +1,28 @@
+{
+  "scope": "Japanese PlayStation edition · licensed and bonus cars",
+  "complete": true,
+  "sources": [
+    ["Side by Side and Battle Gear Archive", "https://fmecha.github.io/battlegear/sidebs/sbss_car/"]
+  ],
+  "cars": [
+    ["Toyota", "AE86 Corolla Levin GT", "FR"],
+    ["Toyota", "AE86 Sprinter Trueno GTV", "FR"],
+    ["Toyota", "ST205 Celica GT-Four WRC", "AWD"],
+    ["Toyota", "JZA80 Supra RZ", "FR"],
+    ["Subaru", "BG5 Legacy Touring Wagon GT-B", "AWD"],
+    ["Subaru", "GC8 Impreza WRX STi Version III", "AWD"],
+    ["Nissan", "RPS13 180SX", "FR"],
+    ["Nissan", "S13 Silvia K's", "FR"],
+    ["Nissan", "BNR32 Skyline GT-R", "AWD"],
+    ["Nissan", "BCNR33 Skyline GT-R", "AWD"],
+    ["Honda", "EF-8 CR-X SiR", "FF"],
+    ["Honda", "EG-6 Civic SiR", "FF"],
+    ["Honda", "NA1 NSX", "MR"],
+    ["Mazda", "FD3S RX-7 RZ", "FR"],
+    ["Mazda", "FC3S Savanna RX-7 ∞", "FR"],
+    ["Mitsubishi", "CN9A Lancer GSR Evolution IV", "AWD"],
+    ["Taito", "Van"],
+    ["Taito", "1BOX"],
+    ["Taito", "Truck"]
+  ]
+}

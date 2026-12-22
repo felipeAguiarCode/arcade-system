@@ -1,0 +1,32 @@
+{
+  "scope": "Selected distinct models documented for the PSP edition",
+  "complete": false,
+  "sources": [
+    [
+      "PSP driving and vehicle guide",
+      "https://gamefaqs.gamespot.com/psp/927141-need-for-speed-most-wanted-5-1-0/faqs/81939"
+    ],
+    [
+      "PSP car showcase footage",
+      "https://www.youtube.com/watch?v=lhBDx1Ppy2U"
+    ]
+  ],
+  "cars": [
+    ["Audi","A3 3.2 quattro","AWD"],
+    ["Audi","TT 3.2 quattro","AWD"],
+    ["BMW","M3 GTR","FR"],
+    ["Chevrolet","Cobalt SS","FF"],
+    ["Chevrolet","Corvette C6","FR"],
+    ["Ford","GT","MR"],
+    ["Ford","Mustang GT","FR"],
+    ["Lamborghini","Gallardo","AWD"],
+    ["Mazda","Mazda3","FF"],
+    ["Mazda","RX-8","FR"],
+    ["Mitsubishi","Eclipse","FF"],
+    ["Mitsubishi","Lancer Evolution VIII","AWD"],
+    ["Porsche","911 Carrera 4S","AWD"],
+    ["Porsche","Carrera GT","MR"],
+    ["Subaru","Impreza WRX STI","AWD"],
+    ["Volkswagen","Golf GTI","FF"]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "Selectable vehicles",
+  "complete": true,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://www.arcade-museum.com/Videogame/out-runners"
+    ]
+  ],
+  "cars": [
+    [
+      "OutRunners",
+      "Speed Buster"
+    ],
+    [
+      "OutRunners",
+      "Mad Power"
+    ],
+    [
+      "OutRunners",
+      "Easy Handling"
+    ],
+    [
+      "OutRunners",
+      "Smooth Operator"
+    ],
+    [
+      "OutRunners",
+      "Quick Reactor"
+    ],
+    [
+      "OutRunners",
+      "Bad Boy"
+    ],
+    [
+      "OutRunners",
+      "Road Monster"
+    ],
+    [
+      "OutRunners",
+      "Wild Chaser"
+    ]
+  ]
+}

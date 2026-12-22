@@ -1,0 +1,13 @@
+{
+  "scope": "",
+  "complete": false,
+  "sources": [],
+  "cars": [
+    ["Toyota", "Sprinter Trueno (AE86)", "FR"],
+    ["Mazda", "MX-5", "FR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD"],
+    ["Dodge", "Viper RT/10", "FR"],
+    ["McLaren", "F1", "MR"]
+  ]
+}

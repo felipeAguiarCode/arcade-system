@@ -1,0 +1,13 @@
+{
+  "scope": "",
+  "complete": false,
+  "sources": [],
+  "cars": [
+    ["Nissan", "Fairlady Z (S30)", "FR", "Devil Z"],
+    ["Nissan", "Skyline GT-R (R34)", "AWD"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mazda", "RX-8", "FR"],
+    ["Mitsubishi", "Lancer Evolution V", "AWD"],
+    ["Nissan", "Silvia (S15)", "FR"]
+  ]
+}

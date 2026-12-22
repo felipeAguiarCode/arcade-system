@@ -1,0 +1,70 @@
+{
+  "title": "Initial D Arcade Stage 7 AAX",
+  "year": 2012,
+  "style": "Touge arcade",
+  "art": "mountain",
+  "description": "Race manga rivals on Japanese mountain passes in Sega’s Double Ace Cross arcade release.",
+  "overview": "Legend of the Streets retells rival battles, while Tag Battle pairs two drivers. Course direction and repeated time-attack runs help you learn where to brake before each hairpin.",
+  "modes": [
+    "Legend of the Streets",
+    "Time Attack",
+    "In-store Battle",
+    "Tag Battle",
+    "Online Battle"
+  ],
+  "tracks": [
+    {
+      "name": "Lake Akina",
+      "type": "Lakeside circuit",
+      "layout": "lakeakina"
+    },
+    {
+      "name": "Akina",
+      "type": "Mountain pass",
+      "layout": "haruna"
+    },
+    {
+      "name": "Akagi",
+      "type": "Mountain pass",
+      "layout": "akagi"
+    },
+    {
+      "name": "Myogi",
+      "type": "Mountain pass",
+      "layout": "myogi"
+    },
+    {
+      "name": "Usui",
+      "type": "Mountain circuit",
+      "layout": "usui"
+    },
+    {
+      "name": "Irohazaka",
+      "type": "Mountain pass",
+      "layout": "iroha"
+    },
+    {
+      "name": "Tsukuba",
+      "type": "Mountain pass",
+      "layout": "tsukubapass"
+    },
+    {
+      "name": "Happogahara",
+      "type": "Mountain pass",
+      "layout": "happogahara"
+    },
+    {
+      "name": "Tsubaki Line",
+      "type": "Mountain pass",
+      "layout": "tsubakiline"
+    }
+  ],
+  "trackSource": "https://initiald.sega.com/inid7aax/special04.html",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://initiald.sega.com/inid7aax/howto02.html"
+}

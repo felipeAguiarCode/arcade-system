@@ -1,0 +1,27 @@
+{
+  "title": "Zero4 Champ RR-Z",
+  "year": 1995,
+  "style": "Drag racing",
+  "art": "drag",
+  "description": "A Japanese Super Famicom drag racer built around the standing 400-meter sprint.",
+  "overview": "The campaign places short races alongside car purchases and upgrades. Launch timing and each gear change count over the short distance.",
+  "modes": [
+    "Story",
+    "Drag races"
+  ],
+  "tracks": [
+    {
+      "name": "400-meter straight",
+      "type": "Drag strip",
+      "layout": "straight"
+    }
+  ],
+  "trackSource": "https://w.atwiki.jp/zero4/pages/17.html",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://w.atwiki.jp/zero4/pages/17.html"
+}

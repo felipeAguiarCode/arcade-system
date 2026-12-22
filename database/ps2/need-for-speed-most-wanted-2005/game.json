@@ -1,0 +1,44 @@
+{
+  "title": "Need for Speed: Most Wanted",
+  "year": 2005,
+  "style": "Street racing & pursuits",
+  "art": "city",
+  "description": "Climb Rockport’s Blacklist through street races, time trials and escalating police pursuits.",
+  "overview": "Race wins alone cannot open every Blacklist challenge. The career also asks the player to build bounty and reach pursuit milestones before challenging the next rival.",
+  "modes": [
+    "Blacklist career",
+    "Circuit",
+    "Sprint",
+    "Drag",
+    "Speedtrap",
+    "Tollbooth",
+    "Challenge Series",
+    "Police pursuits"
+  ],
+  "tracks": [
+    {
+      "name": "Rosewood",
+      "type": "City district"
+    },
+    {
+      "name": "Camden Beach",
+      "type": "City district"
+    },
+    {
+      "name": "Rockport",
+      "type": "City district"
+    }
+  ],
+  "trackSource": "https://nfs.fandom.com/wiki/Need_for_Speed:_Most_Wanted/Cars",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://nfs.fandom.com/wiki/Need_for_Speed:_Most_Wanted/Cars"
+}

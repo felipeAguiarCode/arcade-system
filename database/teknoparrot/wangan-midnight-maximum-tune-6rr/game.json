@@ -1,0 +1,118 @@
+{
+  "title": "Wangan Midnight Maximum Tune 6RR",
+  "year": 2021,
+  "style": "Highway Street Racing",
+  "art": "tunnel",
+  "description": "Race the Shuto Expressway in the 6RR revision of Bandai Namco’s arcade series.",
+  "overview": "Story Mode follows manga rivals across the expressway. The cabinet also offers local battles, ghost opponents and timed runs on routes extending from central Tokyo to port roads and mountain passes.",
+  "modes": [
+    "Story",
+    "Local Versus Battle",
+    "Online Ghost Versus Battle",
+    "Time Attack"
+  ],
+  "tracks": [
+    {
+      "name": "C1",
+      "type": "Expressway",
+      "layout": "c1"
+    },
+    {
+      "name": "Yaesu Line",
+      "type": "Expressway",
+      "layout": "yaesu"
+    },
+    {
+      "name": "New Belt Line",
+      "type": "Expressway",
+      "layout": "belt"
+    },
+    {
+      "name": "Fukutoshin Line · Shibuya and Shinjuku",
+      "type": "Expressway"
+    },
+    {
+      "name": "Fukutoshin Line · Ikebukuro and Yamate Tunnel",
+      "type": "Expressway"
+    },
+    {
+      "name": "Wangan Line",
+      "type": "Expressway",
+      "layout": "wangan"
+    },
+    {
+      "name": "Yokohane Line",
+      "type": "Expressway",
+      "layout": "yokohane"
+    },
+    {
+      "name": "Minato Mirai",
+      "type": "Expressway",
+      "layout": "minato"
+    },
+    {
+      "name": "Nagoya Expressway Loop",
+      "type": "Expressway",
+      "layout": "nagoya"
+    },
+    {
+      "name": "Hanshin Expressway Loop",
+      "type": "Expressway",
+      "layout": "osaka"
+    },
+    {
+      "name": "Fukuoka Urban Expressway",
+      "type": "Expressway",
+      "layout": "fukuoka"
+    },
+    {
+      "name": "Hakone",
+      "type": "Mountain route",
+      "layout": "hakonemax"
+    },
+    {
+      "name": "Mt. Taikan",
+      "type": "Mountain route",
+      "layout": "taikan"
+    },
+    {
+      "name": "Hiroshima Expressway",
+      "type": "Expressway"
+    },
+    {
+      "name": "Kobe",
+      "type": "Expressway"
+    },
+    {
+      "name": "Metro Highway · Tokyo",
+      "type": "Expressway",
+      "layout": "metrotokyo"
+    },
+    {
+      "name": "Metro Highway · Kanagawa",
+      "type": "Expressway"
+    }
+  ],
+  "trackSource": "https://wanganmaxi-official.com/wanganmaxi6rr/en/system/course/",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "International cabinets",
+      "English"
+    ]
+  ],
+  "source": "https://wanganmaxi-official.com/wanganmaxi6rr/en/",
+  "trackSources": [
+    [
+      "Bandai Namco course index",
+      "https://wanganmaxi-official.com/wanganmaxi6rr/en/system/course/"
+    ],
+    [
+      "6RR arcade time-attack profiles",
+      "https://www.teknoparrot.com/en/Highscore/GameSpecificExternal/WMMT6RR"
+    ]
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Wangan Midnight Maximum Tune 3DX+",
+  "year": 2010,
+  "style": "Highway Street Racing",
+  "art": "expressway",
+  "description": "The 3DX+ cabinet adds Fukuoka and new cars to the Maximum Tune 3 expressway formula.",
+  "overview": "Story wins build a car for faster rivals. Course knowledge and preserving speed through the expressway’s junctions matter in versus play.",
+  "modes": [
+    "Story",
+    "Ghost Battle",
+    "Time Attack",
+    "Versus"
+  ],
+  "tracks": [
+    {
+      "name": "C1 Inner / Outer",
+      "type": "Expressway",
+      "layout": "c1"
+    },
+    {
+      "name": "New Belt Line",
+      "type": "Expressway",
+      "layout": "belt"
+    },
+    {
+      "name": "Wangan Line",
+      "type": "Expressway",
+      "layout": "wangan"
+    },
+    {
+      "name": "Yokohane Line",
+      "type": "Expressway",
+      "layout": "yokohane"
+    },
+    {
+      "name": "Nagoya Expressway Loop",
+      "type": "Expressway",
+      "layout": "nagoya"
+    },
+    {
+      "name": "Hanshin Expressway Loop",
+      "type": "Expressway",
+      "layout": "osaka"
+    },
+    {
+      "name": "Fukuoka Urban Expressway",
+      "type": "Expressway",
+      "layout": "fukuoka"
+    },
+    {
+      "name": "Hakone Outward / Backward",
+      "type": "Mountain route",
+      "layout": "hakonemax"
+    },
+    {
+      "name": "Metropolitan Expressway · Tokyo",
+      "type": "Expressway",
+      "layout": "metrotokyo"
+    },
+    {
+      "name": "Metropolitan Expressway · Kanagawa",
+      "type": "Expressway",
+      "layout": "metrokanagawa"
+    }
+  ],
+  "trackSource": "https://bandainamco-am.co.jp/am/english/aa/wanganmaxi3dxplus/course/guide.php",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "International arcade edition",
+      "English"
+    ]
+  ],
+  "source": "https://bandainamco-am.co.jp/am/english/aa/wanganmaxi3dxplus/"
+}

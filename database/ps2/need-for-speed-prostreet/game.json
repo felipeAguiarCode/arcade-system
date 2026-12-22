@@ -1,0 +1,55 @@
+{
+  "title": "Need for Speed: ProStreet",
+  "year": 2007,
+  "style": "Circuit racing & drag & drift",
+  "art": "drift",
+  "description": "Build race cars for sanctioned events across drag, grip, drift and high-speed disciplines.",
+  "overview": "Ryan Cooper progresses through Race Days and challenges discipline champions. Each car can be prepared for a particular event type, and damage affects performance during a race day.",
+  "modes": [
+    "Career",
+    "Race Day",
+    "Grip",
+    "Drag",
+    "Drift",
+    "Speed Challenge"
+  ],
+  "tracks": [
+    {
+      "name": "Nevada Highway",
+      "type": "Speed course"
+    },
+    {
+      "name": "Chicago Airfield",
+      "type": "Race venue"
+    },
+    {
+      "name": "Portland International Raceway",
+      "type": "Circuit"
+    },
+    {
+      "name": "Autopolis",
+      "type": "Circuit",
+      "layout": "autopolis"
+    },
+    {
+      "name": "Ebisu",
+      "type": "Drift venue"
+    },
+    {
+      "name": "Willow Springs",
+      "type": "Circuit"
+    }
+  ],
+  "trackSource": "https://www.nfsunlimited.net/prostreet/tracklist",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamefaqs.gamespot.com/ps2/939804-need-for-speed-prostreet/faqs/51481"
+}

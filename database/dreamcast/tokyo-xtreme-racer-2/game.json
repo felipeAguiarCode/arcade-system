@@ -1,0 +1,46 @@
+{
+  "title": "Tokyo Xtreme Racer 2",
+  "year": 2000,
+  "style": "Highway Street Racing",
+  "art": "tunnel",
+  "description": "Tokyo’s Dreamcast expressway duels return with more rivals, more roads and a deeper tuning garage.",
+  "overview": "Quest mode sends players after rival teams and independent drivers. Their cars use in-game chassis codes tied to familiar Japanese road cars.",
+  "modes": [
+    "Quest",
+    "Quick Race",
+    "Time Attack"
+  ],
+  "tracks": [
+    {
+      "name": "Tokyo C1",
+      "type": "Expressway",
+      "layout": "c1"
+    },
+    {
+      "name": "New Belt Line",
+      "type": "Expressway",
+      "layout": "belt"
+    },
+    {
+      "name": "Wangan Route",
+      "type": "Expressway",
+      "layout": "wangan"
+    }
+  ],
+  "trackSource": "https://gamefaqs.gamespot.com/dreamcast/340312-tokyo-xtreme-racer-2/faqs/10683",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamefaqs.gamespot.com/dreamcast/340312-tokyo-xtreme-racer-2/faqs/10683"
+}

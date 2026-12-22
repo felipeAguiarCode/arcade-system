@@ -1,0 +1,38 @@
+{
+  "tracks": [
+    {"name":"Palm Beach","type":"OutRun 2 · Stage 1"},
+    {"name":"Deep Lake","type":"OutRun 2 · Stage 2A"},
+    {"name":"Alpine","type":"OutRun 2 · Stage 2B"},
+    {"name":"Castle Wall","type":"OutRun 2 · Stage 3A"},
+    {"name":"Coniferous Forest","type":"OutRun 2 · Stage 3B"},
+    {"name":"Desert","type":"OutRun 2 · Stage 3C"},
+    {"name":"Cloudy Highland","type":"OutRun 2 · Stage 4A"},
+    {"name":"Industrial Complex","type":"OutRun 2 · Stage 4B"},
+    {"name":"Snow Mountain","type":"OutRun 2 · Stage 4C"},
+    {"name":"Ghost Forest","type":"OutRun 2 · Stage 4D"},
+    {"name":"Tulip Garden","type":"OutRun 2 · Stage 5A"},
+    {"name":"Metropolis","type":"OutRun 2 · Stage 5B"},
+    {"name":"Ancient Ruins","type":"OutRun 2 · Stage 5C"},
+    {"name":"Imperial Avenue","type":"OutRun 2 · Stage 5D"},
+    {"name":"Cape Way","type":"OutRun 2 · Stage 5E"},
+    {"name":"Sunny Beach","type":"Special Tours · Stage 1"},
+    {"name":"Bay Area","type":"Special Tours · Stage 2A"},
+    {"name":"National Park","type":"Special Tours · Stage 2B"},
+    {"name":"Water Falls","type":"Special Tours · Stage 3A"},
+    {"name":"Big Forest","type":"Special Tours · Stage 3B"},
+    {"name":"Canyon","type":"Special Tours · Stage 3C"},
+    {"name":"Lost City","type":"Special Tours · Stage 4A"},
+    {"name":"Casino Town","type":"Special Tours · Stage 4B"},
+    {"name":"Ice Scape","type":"Special Tours · Stage 4C"},
+    {"name":"Jungle","type":"Special Tours · Stage 4D"},
+    {"name":"Giant Statues","type":"Special Tours · Stage 5A"},
+    {"name":"Legend","type":"Special Tours · Stage 5B"},
+    {"name":"Floral Village","type":"Special Tours · Stage 5C"},
+    {"name":"Milky Way","type":"Special Tours · Stage 5D"},
+    {"name":"Skyscrapers","type":"Special Tours · Stage 5E"}
+  ],
+  "trackSources": [
+    ["Stage index and version notes","https://gamefaqs.gamespot.com/boards/931342-outrun-2006-coast-2-coast/43366916"],
+    ["SEGA Special Tours operator manual","https://segaretro.org/images/2/20/OutRun2SP_Chihiro_US_Manual_Standard.pdf"]
+  ]
+}

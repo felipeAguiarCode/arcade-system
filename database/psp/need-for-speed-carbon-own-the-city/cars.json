@@ -1,0 +1,38 @@
+{
+  "scope": "PlayStation Portable edition",
+  "complete": true,
+  "sources": [
+    ["StrategyWiki PSP roster", "https://strategywiki.org/wiki/Need_for_Speed_Carbon:_Own_the_City/Cars"]
+  ],
+  "cars": [
+    ["Mazda", "Mazdaspeed3", "FF"],
+    ["Mazda", "RX-8", "FR"],
+    ["Mazda", "RX-7", "FR"],
+    ["Nissan", "240SX", "FR"],
+    ["Nissan", "Skyline GT-R (R34)", "AWD"],
+    ["Nissan", "350Z", "FR"],
+    ["Mitsubishi", "Lancer Evolution IX", "AWD"],
+    ["Mitsubishi", "Eclipse GT", "FF"],
+    ["Chevrolet", "Cobalt SS", "FF"],
+    ["Chevrolet", "Corvette Z06", "FR"],
+    ["Volkswagen", "Golf GTI", "FF"],
+    ["Pontiac", "Solstice", "FR"],
+    ["Pontiac", "Firebird", "FR"],
+    ["Pontiac", "GTO", "FR"],
+    ["Toyota", "MR2", "MR"],
+    ["Toyota", "Supra", "FR"],
+    ["Ford", "Mustang (1967)", "FR"],
+    ["Ford", "Mustang GT", "FR"],
+    ["Ford", "GT", "MR"],
+    ["Audi", "TT 3.2 Quattro", "AWD"],
+    ["Chrysler", "300C SRT8", "FR"],
+    ["Lotus", "Elise", "MR"],
+    ["Subaru", "Impreza WRX STI", "AWD"],
+    ["Aston Martin", "DB9", "FR"],
+    ["Porsche", "911 Carrera S", "RR"],
+    ["Porsche", "Carrera GT", "MR"],
+    ["Mercedes-Benz", "SL 65 AMG", "FR"],
+    ["Lamborghini", "Gallardo", "AWD"],
+    ["Lamborghini", "Murciélago", "AWD"]
+  ]
+}

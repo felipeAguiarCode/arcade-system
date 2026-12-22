@@ -1,0 +1,48 @@
+{
+  "title": "Need for Speed: Underground 2",
+  "year": 2004,
+  "style": "Street racing & tuning",
+  "art": "city",
+  "description": "Explore Bayview, find race meets and develop your garage through one of the series’ first open-world careers.",
+  "overview": "Garages and shops give the map its rhythm. SUVs have their own race events, while Street X uses tight, low-speed layouts with short straights.",
+  "modes": [
+    "Career",
+    "Circuit",
+    "Sprint",
+    "Drag",
+    "Drift",
+    "Street X",
+    "Underground Racing League",
+    "Outrun"
+  ],
+  "tracks": [
+    {
+      "name": "Bayview",
+      "type": "Open city"
+    },
+    {
+      "name": "Jackson Heights",
+      "type": "Mountain district"
+    },
+    {
+      "name": "Coal Harbor",
+      "type": "Industrial district"
+    },
+    {
+      "name": "Bayview Airport",
+      "type": "URL circuit"
+    }
+  ],
+  "trackSource": "https://nfs.fandom.com/wiki/Need_for_Speed:_Underground_2/Cars",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://nfs.fandom.com/wiki/Need_for_Speed:_Underground_2/Cars"
+}

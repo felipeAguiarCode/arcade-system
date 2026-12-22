@@ -1,0 +1,38 @@
+{
+  "title": "Need for Speed: Most Wanted (2012)",
+  "year": 2012,
+  "style": "Street racing & pursuits",
+  "art": "city",
+  "description": "Criterion’s Fairhaven open world brings high-speed pursuits and the Most Wanted rival list to PlayStation Vita.",
+  "overview": "Discover new cars at Jack Spots, run the events assigned to each vehicle, and earn Speed Points to challenge Fairhaven’s fastest drivers.",
+  "modes": [
+    "Most Wanted list",
+    "Open-world freeroam",
+    "Circuit",
+    "Sprint",
+    "Speed Run",
+    "Ambush"
+  ],
+  "tracks": [
+    {
+      "name": "Fairhaven",
+      "type": "Open city"
+    },
+    {
+      "name": "Hughes International Airport",
+      "type": "Road area"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/12129-need-for-speed-most-wanted",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/12129-need-for-speed-most-wanted"
+}

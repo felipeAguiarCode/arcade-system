@@ -1,0 +1,42 @@
+{
+  "scope": "Selected documented vehicles",
+  "complete": false,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://gamesdb.launchbox-app.com/games/details/37988-outrun-2-sp-sdx"
+    ]
+  ],
+  "cars": [
+    [
+      "Ferrari",
+      "360 Spider",
+      "MR"
+    ],
+    [
+      "Ferrari",
+      "F40",
+      "MR"
+    ],
+    [
+      "Ferrari",
+      "F50",
+      "MR"
+    ],
+    [
+      "Ferrari",
+      "Enzo Ferrari",
+      "MR"
+    ],
+    [
+      "Ferrari",
+      "Testarossa",
+      "MR"
+    ],
+    [
+      "Ferrari",
+      "365 GTS/4 Daytona",
+      "FR"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["Japanese release and 16-car count", "https://w.atwiki.jp/gcmatome/pages/5755.html"]
+  ],
+  "cars": [
+    ["Toyota", "Corolla Levin (AE86)", "FR", "Type1-A"],
+    ["Mazda", "Eunos Roadster", "FR", "Type1-D"],
+    ["Nissan", "180SX", "FR", "Type2-D"],
+    ["Toyota", "Supra (A80)", "FR", "Type3-B"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD", "Type3-C"],
+    ["Mazda", "RX-7 (FD3S)", "FR", "Type3-E"]
+  ]
+}

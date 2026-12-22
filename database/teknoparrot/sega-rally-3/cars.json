@@ -1,0 +1,26 @@
+{
+  "scope": "Championship, Quick Race unlocks and Classic cars",
+  "complete": true,
+  "sources": [
+    [
+      "Arcade game mode and car reference",
+      "https://en.wikipedia.org/wiki/Sega_Rally_3#Gameplay"
+    ],
+    [
+      "Sega Rally 3 twin cabinet manual",
+      "https://wwyss.ch/Arcades_Manuals/Manuals/Arcades/Sega%20Rally%203%20TWIN%20Manual.pdf"
+    ]
+  ],
+  "cars": [
+    ["Citroën","C4 WRC","AWD"],
+    ["Ford","Focus RS WRC '07","AWD"],
+    ["Mitsubishi","Lancer Evolution X","AWD"],
+    ["Peugeot","207 S2000","AWD"],
+    ["Subaru","Impreza WRC '08","AWD"],
+    ["Suzuki","SX4 WRC","AWD"],
+    ["Bowler","Nemesis","AWD"],
+    ["McRae","Enduro","AWD"],
+    ["Toyota","Celica GT-Four (ST205)","AWD"],
+    ["Lancia","Delta HF Integrale","AWD"]
+  ]
+}

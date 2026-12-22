@@ -1,0 +1,39 @@
+{
+  "scope": "Selected PlayStation 2 career cars",
+  "complete": false,
+  "sources": [
+    [
+      "PlayStation 2 car guide",
+      "https://gamefaqs.gamespot.com/ps2/939804-need-for-speed-prostreet/faqs/51481"
+    ],
+    [
+      "PS2 car selection footage",
+      "https://www.youtube.com/watch?v=xYQBgsYc8NY"
+    ]
+  ],
+  "cars": [
+    ["Acura","Integra Type R","FF"],
+    ["Audi","TT 3.2 quattro","AWD"],
+    ["BMW","M3 (E46)","FR"],
+    ["Chevrolet","Cobalt SS","FF"],
+    ["Chevrolet","Corvette Z06","FR"],
+    ["Dodge","Challenger R/T","FR"],
+    ["Dodge","Charger R/T","FR"],
+    ["Dodge","Viper SRT10","FR"],
+    ["Ford","GT","MR"],
+    ["Ford","Mustang GT","FR"],
+    ["Ford","Shelby GT500 (1967)","FR"],
+    ["Infiniti","G35","FR"],
+    ["Mazda","RX-7 (FD3S)","FR"],
+    ["Mazda","RX-8","FR"],
+    ["Mitsubishi","Lancer Evolution IX","AWD"],
+    ["Mitsubishi","Lancer Evolution X","AWD"],
+    ["Nissan","240SX (S13)","FR"],
+    ["Nissan","350Z","FR"],
+    ["Nissan","Skyline GT-R (R34)","AWD"],
+    ["Porsche","911 Turbo","AWD"],
+    ["Subaru","Impreza WRX STI","AWD"],
+    ["Toyota","Supra","FR"],
+    ["Volkswagen","Golf GTI","FF"]
+  ]
+}

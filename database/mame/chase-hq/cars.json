@@ -1,0 +1,17 @@
+{
+  "scope": "Selectable vehicles",
+  "complete": true,
+  "sources": [
+    [
+      "Game and vehicle reference",
+      "https://www.arcade-museum.com/Videogame/chase-h-q"
+    ]
+  ],
+  "cars": [
+    [
+      "Porsche",
+      "928 police car (inspiration)",
+      "FR"
+    ]
+  ]
+}

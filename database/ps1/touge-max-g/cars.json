@@ -1,0 +1,16 @@
+{
+  "scope": "Japanese edition · selected licensed cars and novelty unlock",
+  "complete": false,
+  "sources": [
+    ["Published Japanese game and car reference", "https://w.atwiki.jp/aniwotawiki/pages/58275.html"]
+  ],
+  "cars": [
+    ["Honda", "Integra Type R", "FF"],
+    ["Honda", "S2000", "FR"],
+    ["Honda", "NSX", "MR"],
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mitsubishi", "Lancer Evolution V", "AWD"],
+    ["Mazda", "Eunos Roadster", "FR"],
+    ["Touge Max", "Tractor"]
+  ]
+}

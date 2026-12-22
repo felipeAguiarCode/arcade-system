@@ -1,0 +1,137 @@
+{
+  "title": "Need for Speed: Porsche Unleashed",
+  "year": 2000,
+  "style": "Arcade circuit & road racing",
+  "art": "coast",
+  "description": "Trace Porsche’s racing history from the 356 to the 911 GT1 in classic road races and driving tests.",
+  "overview": "The PlayStation edition has a separate course selection from the PC version. Evolution leads through generations of Porsche road and competition cars, and Factory Driver adds precision-driving challenges.",
+  "modes": [
+    "Evolution",
+    "Factory Driver",
+    "Quick Race",
+    "Split-screen"
+  ],
+  "tracks": [
+    {
+      "name": "Dusk Valley",
+      "type": "Road course · France"
+    },
+    {
+      "name": "Northern Valley",
+      "type": "Road course · France"
+    },
+    {
+      "name": "Riviera",
+      "type": "Road course · France"
+    },
+    {
+      "name": "Seaside",
+      "type": "Road course · France"
+    },
+    {
+      "name": "Black Forest",
+      "type": "Road course · Germany"
+    },
+    {
+      "name": "Castletown",
+      "type": "Road course · Germany"
+    },
+    {
+      "name": "Fortress Village",
+      "type": "Road course · Germany"
+    },
+    {
+      "name": "Snow Ridge",
+      "type": "Road course · Germany"
+    },
+    {
+      "name": "Bamboo Forest",
+      "type": "Road course · Japan"
+    },
+    {
+      "name": "Garden Village",
+      "type": "Road course · Japan"
+    },
+    {
+      "name": "Metropolis",
+      "type": "Road course · Japan"
+    },
+    {
+      "name": "Shipyards",
+      "type": "Road course · Japan"
+    },
+    {
+      "name": "Country Moors",
+      "type": "Road course · Scotland"
+    },
+    {
+      "name": "Harbour",
+      "type": "Road course · Scotland"
+    },
+    {
+      "name": "Highlander Road",
+      "type": "Road course · Scotland"
+    },
+    {
+      "name": "Lighthouse Cliffs",
+      "type": "Road course · Scotland"
+    },
+    {
+      "name": "Cactus Canyon",
+      "type": "Road course · United States"
+    },
+    {
+      "name": "Desert Valley",
+      "type": "Road course · United States"
+    },
+    {
+      "name": "Downtown",
+      "type": "Road course · United States"
+    },
+    {
+      "name": "Dusty Ridge",
+      "type": "Road course · United States"
+    },
+    {
+      "name": "Circuit A",
+      "type": "Test circuit"
+    },
+    {
+      "name": "Circuit B",
+      "type": "Test circuit"
+    },
+    {
+      "name": "Circuit C (GT1)",
+      "type": "Test circuit"
+    },
+    {
+      "name": "Circuit C (GT2)",
+      "type": "Test circuit"
+    },
+    {
+      "name": "Circuit C (GT3)",
+      "type": "Test circuit"
+    }
+  ],
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "United Kingdom · Porsche 2000",
+      "English"
+    ]
+  ],
+  "trackSources": [
+    [
+      "PlayStation course and timed-run index",
+      "https://www.speedrun.com/nfspupsx/levels"
+    ],
+    [
+      "All PlayStation tracks in gameplay",
+      "https://www.youtube.com/watch?v=WX1D_OTFhdQ"
+    ]
+  ],
+  "source": "https://www.mobygames.com/game/1398/need-for-speed-porsche-unleashed/"
+}

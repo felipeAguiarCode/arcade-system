@@ -1,0 +1,69 @@
+{
+  "title": "Need for Speed III: Hot Pursuit",
+  "year": 1998,
+  "style": "Arcade pursuit",
+  "art": "coast",
+  "description": "Drive exotic road cars through mountain roads and coastal towns while police try to break up the race.",
+  "overview": "The PlayStation release includes ranked tournaments and knockout events. Hot Pursuit adds roadblocks and patrol cars to routes that already reward a clean line through blind bends.",
+  "modes": [
+    "Single Race",
+    "Hot Pursuit",
+    "Tournament",
+    "Knockout",
+    "Two-player racing"
+  ],
+  "tracks": [
+    {
+      "name": "Hometown",
+      "type": "Road course"
+    },
+    {
+      "name": "Redrock Ridge",
+      "type": "Road course"
+    },
+    {
+      "name": "Atlantica",
+      "type": "Road course"
+    },
+    {
+      "name": "Rocky Pass",
+      "type": "Road course"
+    },
+    {
+      "name": "Country Woods",
+      "type": "Road course"
+    },
+    {
+      "name": "Lost Canyons",
+      "type": "Road course"
+    },
+    {
+      "name": "Aquatica",
+      "type": "Road course"
+    },
+    {
+      "name": "Summit",
+      "type": "Road course"
+    },
+    {
+      "name": "Empire City",
+      "type": "Road course"
+    }
+  ],
+  "trackSource": "https://gamefaqs.gamespot.com/ps/198115-need-for-speed-iii-hot-pursuit/faqs/18096",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamefaqs.gamespot.com/ps/198115-need-for-speed-iii-hot-pursuit/faqs/18096"
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "",
+  "complete": false,
+  "sources": [],
+  "cars": [
+    ["Mazda", "Savanna RX-7 (FC3S)", "FR"],
+    ["Nissan", "Silvia", "FR"],
+    ["Honda", "S2000", "FR"],
+    ["Honda", "Integra Type R", "FF"],
+    ["Mitsubishi", "Lancer Evolution III", "AWD"],
+    ["Nismo", "Skyline GT-R", "AWD"]
+  ]
+}

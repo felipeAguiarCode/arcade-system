@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["PS1 race and garage guide", "https://gamefaqs.gamespot.com/ps/199031-tokyo-highway-battle/faqs/19707"]
+  ],
+  "cars": [
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Honda", "NSX", "MR"],
+    ["Nissan", "Silvia (S13)", "FR"],
+    ["Nissan", "Skyline GT-R (R33)", "AWD"],
+    ["Toyota", "Supra (A80)", "FR"],
+    ["Toyota", "Corolla Levin (AE86)", "FR"]
+  ]
+}

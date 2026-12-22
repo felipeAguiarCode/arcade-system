@@ -1,0 +1,39 @@
+{
+  "title": "Battle Gear 4 Tuned",
+  "year": 2006,
+  "style": "Touge arcade",
+  "art": "mountain",
+  "description": "Taito mixes technical hill roads, faster circuits and licensed street cars in its tuned arcade revision.",
+  "overview": "The cabinet’s class system gives compact cars and faster sports cars different pacing. Tuned adds cars, layouts and setup options to Battle Gear 4.",
+  "modes": [
+    "Arcade race",
+    "Time Attack",
+    "Network competition"
+  ],
+  "tracks": [
+    {
+      "name": "Beginner",
+      "type": "Arcade course"
+    },
+    {
+      "name": "Intermediate",
+      "type": "Arcade course"
+    },
+    {
+      "name": "Advanced",
+      "type": "Arcade course"
+    },
+    {
+      "name": "Super Advanced",
+      "type": "Arcade course"
+    }
+  ],
+  "trackSource": "https://battlegear.net/bg4tuned/index.html",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://battlegear.net/bg4tuned/index.html"
+}

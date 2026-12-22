@@ -1,0 +1,42 @@
+{
+  "scope": "PS2 edition · 30 cars",
+  "complete": true,
+  "sources": [
+    ["Taito’s original 18 cars", "https://battlegear.net/archives/bg2/18cars.html"],
+    ["Taito’s 11 additions", "https://battlegear.net/archives/bg2/11cars.html"],
+    ["PS2 lineup count from Response", "https://response.jp/article/2001/03/07/7646.html"],
+    ["Tokyo Road Race console gameplay", "https://www.youtube.com/watch?v=fE22MRkA284"]
+  ],
+  "cars": [
+    ["Toyota", "Supra RZ", "FR"],
+    ["Toyota", "Celica GT-Four", "AWD"],
+    ["Toyota", "Corolla Levin BZ-R", "FF"],
+    ["Toyota", "Sprinter Trueno Gt-Apex", "FR"],
+    ["Toyota", "Corolla Levin GTV", "FR"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD"],
+    ["Nissan", "Silvia K'S", "FR"],
+    ["Nissan", "180Sx Type-S", "FR"],
+    ["Honda", "NSX Type-S Zero", "MR"],
+    ["Honda", "Integra Type-R", "FF"],
+    ["Honda", "Civic Type-R", "FF"],
+    ["Mazda", "Savanna RX-7 ∞", "FR"],
+    ["Mazda", "Roadster 1.8 A-Spec", "FR"],
+    ["Mazda", "Roadster 1.6", "FR"],
+    ["Mitsubishi", "Lancer GSR Evolution IIi", "AWD"],
+    ["Mitsubishi", "Lancer GSR Evolution IV", "AWD"],
+    ["Mitsubishi", "Lancer GSR Evolution V", "AWD"],
+    ["Subaru", "Impreza 22B STi", "AWD"],
+    ["Toyota", "Altezza RS200", "FR"],
+    ["Toyota", "Celica Ss-Ii", "FF"],
+    ["Toyota", "MR-S S Edition", "MR"],
+    ["Nissan", "Skyline GT-R V-Spec (R34)", "AWD"],
+    ["Nissan", "Silvia Spec-R Aero", "FR"],
+    ["Honda", "S2000", "FR"],
+    ["Mazda", "RX-7 Type-Rs", "FR"],
+    ["Mitsubishi", "Lancer GSR Evolution VI", "AWD"],
+    ["Mitsubishi", "Lancer GSR Evolution VI Tomi Makinen Edition", "AWD"],
+    ["Subaru", "Impreza WRX Type-Ra STi Ver.Vi Limited Edition", "AWD"],
+    ["Subaru", "Impreza WRX Type-R STi Ver.Vi Limited Edition", "AWD"],
+    ["Toyota", "Sprinter Trueno AE86 (Mecha Tune)", "FR"]
+  ]
+}

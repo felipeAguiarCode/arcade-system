@@ -1,0 +1,60 @@
+{
+  "scope": "Documented model names and the Pac-Man unlock; team variants excluded",
+  "complete": false,
+  "sources": [
+    [
+      "Ridge Racer Type 4 model reference",
+      "https://ridgeracer.fandom.com/wiki/Ridge_Racer_Type_4"
+    ],
+    [
+      "French vehicle guide",
+      "https://fr.wikipedia.org/wiki/R4:_Ridge_Racer_Type_4#Les_constructeurs"
+    ]
+  ],
+  "cars": [
+    ["Âge","Prophetie",""],
+    ["Âge","Dirigeant",""],
+    ["Âge","Bataille",""],
+    ["Âge","Megere",""],
+    ["Âge","Antilope",""],
+    ["Âge","Averse",""],
+    ["Âge","Licorne",""],
+    ["Âge","Sorciere",""],
+    ["Âge","Supernova",""],
+    ["Âge","Ecureuil",""],
+    ["Assoluto","Promessa",""],
+    ["Assoluto","Bisonte",""],
+    ["Assoluto","Regalo",""],
+    ["Assoluto","Fatalita",""],
+    ["Assoluto","Rondine",""],
+    ["Assoluto","Cavaliere",""],
+    ["Assoluto","Infinito",""],
+    ["Assoluto","Aquila",""],
+    ["Assoluto","Estasi",""],
+    ["Assoluto","Squalo",""],
+    ["Assoluto","Vulcano",""],
+    ["Lizard","Bonfire",""],
+    ["Lizard","Detector",""],
+    ["Lizard","Wisdom",""],
+    ["Lizard","Officer",""],
+    ["Lizard","Colleague",""],
+    ["Lizard","Comrade",""],
+    ["Lizard","Ignition",""],
+    ["Lizard","Tamer",""],
+    ["Lizard","Cataract",""],
+    ["Lizard","Reckless",""],
+    ["Lizard","Nightmare",""],
+    ["Terrazi","Ambitious",""],
+    ["Terrazi","Troop",""],
+    ["Terrazi","Rumor",""],
+    ["Terrazi","Wildboar",""],
+    ["Terrazi","Capital",""],
+    ["Terrazi","Cowboy",""],
+    ["Terrazi","Starlight",""],
+    ["Terrazi","Decision",""],
+    ["Terrazi","Terrific",""],
+    ["Terrazi","Destroyer",""],
+    ["Terrazi","Utopia",""],
+    ["Namco","Pac-Man",""]
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "PSP · 20 dealership cars and four boss cars",
+  "complete": true,
+  "sources": [
+    ["Car lineup and sound showcase", "https://www.youtube.com/watch?v=pCQI5mgLYzs"],
+    ["Four bonus boss cars", "https://www.cheatcc.com/articles/need-for-speed-underground-rivals-cheats-codes-cheat-codes-walkthrough-guide-faq-unlockables-for-psp-psp/"]
+  ],
+  "cars": [
+    ["Ford", "Focus ZX3", "FF"],
+    ["Ford", "Mustang", "FR"],
+    ["Ford", "Mustang SVT Cobra R", "FR"],
+    ["Volkswagen", "Golf GTI", "FF"],
+    ["Dodge", "Neon", "FF"],
+    ["Dodge", "Charger R/T", "FR"],
+    ["Mazda", "MX-5", "FR"],
+    ["Mazda", "RX-7", "FR"],
+    ["Mazda", "RX-8", "FR"],
+    ["Nissan", "Sentra SE-R Spec V", "FF"],
+    ["Nissan", "240SX", "FR"],
+    ["Nissan", "350Z", "FR"],
+    ["Nissan", "Skyline GT-R R34", "AWD"],
+    ["Toyota", "Celica GT-S", "FF"],
+    ["Toyota", "Supra", "FR"],
+    ["Mitsubishi", "Eclipse GSX", "AWD"],
+    ["Mitsubishi", "Lancer Evolution VIII", "AWD"],
+    ["Subaru", "Impreza WRX STI", "AWD"],
+    ["Pontiac", "GTO", "FR"],
+    ["Chevrolet", "Corvette Z06", "FR"],
+    ["Dodge", "Charger R/T (Boss)", "FR"],
+    ["Subaru", "Impreza WRX STI (Boss)", "AWD"],
+    ["Chevrolet", "Corvette Z06 (Boss)", "FR"],
+    ["Nissan", "Skyline GT-R (R34) (Boss)", "AWD"]
+  ]
+}

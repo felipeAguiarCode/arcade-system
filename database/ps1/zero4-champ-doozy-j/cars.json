@@ -1,0 +1,15 @@
+{
+  "scope": "Selected entries",
+  "complete": false,
+  "sources": [
+    ["Japanese release and gameplay reference", "https://www.mobygames.com/game/100888/zero4-champ-doozy-j/"]
+  ],
+  "cars": [
+    ["Mazda", "RX-7 (FD3S)", "FR"],
+    ["Mitsubishi", "Lancer Evolution IV", "AWD"],
+    ["Nissan", "Skyline GT-R (R33)", "AWD"],
+    ["Honda", "Integra Type R", "FF"],
+    ["Toyota", "Supra (A80)", "FR"],
+    ["Subaru", "Impreza WRX STI", "AWD"]
+  ]
+}

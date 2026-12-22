@@ -1,0 +1,23 @@
+{
+  "scope": "Story Mode purchasable cars, including unlocks",
+  "complete": true,
+  "sources": [["Zero4 Champ RR-Z vehicle guide", "https://w.atwiki.jp/zero4/pages/17.html"]],
+  "cars": [
+    ["Toyota", "Celica GT-Four", "AWD"],
+    ["Toyota", "MR2 GT", "MR"],
+    ["Toyota", "Supra RZ", "FR"],
+    ["Nissan", "Skyline GT-R (R32)", "AWD"],
+    ["Nissan", "Skyline GT-R (R33)", "AWD"],
+    ["Mitsubishi", "FTO GPX", "FF"],
+    ["Mitsubishi", "Lancer GSR Evolution III", "AWD"],
+    ["Mitsubishi", "GTO Twin Turbo", "AWD"],
+    ["Mitsubishi", "Eclipse", "FF"],
+    ["Mazda", "Efini RX-7", "FR"],
+    ["Mazda", "Eunos Cosmo Type SX", "FR"],
+    ["Honda", "NSX-R", "MR"],
+    ["Subaru", "Impreza WRX", "AWD"],
+    ["Subaru", "Legacy RS", "AWD"],
+    ["Mitsuoka", "Zero1", "FR"],
+    ["Zero4 Champ", "Funny Car", "FR"]
+  ]
+}

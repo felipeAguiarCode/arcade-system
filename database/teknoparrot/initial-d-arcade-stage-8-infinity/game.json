@@ -1,0 +1,104 @@
+{
+  "title": "Initial D Arcade Stage 8 Infinity",
+  "year": 2014,
+  "style": "Touge arcade",
+  "art": "mountain",
+  "description": "Sega’s eighth arcade installment builds its campaign and multiplayer around Japanese mountain passes.",
+  "overview": "Learn each direction of a pass at Time Attack pace, then carry the same braking points into the tighter rival battles.",
+  "modes": [
+    "Story",
+    "Time Attack",
+    "In-store Battle",
+    "Online Battle"
+  ],
+  "tracks": [
+    {
+      "name": "Lake Akina",
+      "type": "Lakeside circuit",
+      "layout": "lakeakina"
+    },
+    {
+      "name": "Usui",
+      "type": "Mountain circuit",
+      "layout": "usui"
+    },
+    {
+      "name": "Myogi",
+      "type": "Mountain pass",
+      "layout": "myogi"
+    },
+    {
+      "name": "Akagi",
+      "type": "Mountain pass",
+      "layout": "akagi"
+    },
+    {
+      "name": "Akina",
+      "type": "Mountain pass",
+      "layout": "haruna"
+    },
+    {
+      "name": "Irohazaka",
+      "type": "Mountain pass",
+      "layout": "iroha"
+    },
+    {
+      "name": "Hakone",
+      "type": "Mountain pass",
+      "layout": "hakone"
+    },
+    {
+      "name": "Tsukuba",
+      "type": "Mountain pass",
+      "layout": "tsukubapass"
+    },
+    {
+      "name": "Sadamine",
+      "type": "Mountain pass",
+      "layout": "sadamine"
+    },
+    {
+      "name": "Tsuchisaka",
+      "type": "Mountain pass",
+      "layout": "tsuchisaka"
+    },
+    {
+      "name": "Momiji Line",
+      "type": "Mountain pass",
+      "layout": "momiji"
+    },
+    {
+      "name": "Happogahara",
+      "type": "Mountain pass",
+      "layout": "happogahara"
+    },
+    {
+      "name": "Nanamagari",
+      "type": "Mountain pass",
+      "layout": "nanamagari"
+    },
+    {
+      "name": "Nagao",
+      "type": "Mountain pass",
+      "layout": "nagao"
+    },
+    {
+      "name": "Tsubaki Line",
+      "type": "Mountain pass",
+      "layout": "tsubakiline"
+    },
+    {
+      "name": "Akina (Snow)",
+      "type": "Mountain pass · snow",
+      "layout": "haruna"
+    }
+  ],
+  "trackSource": "https://initiald.sega.com/sp_touge.html",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ]
+  ],
+  "source": "https://initiald.sega.jp/inid8/"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Burnout 3: Takedown",
+  "year": 2004,
+  "style": "Contact racing",
+  "art": "circuit",
+  "description": "Criterion puts aggressive overtakes and high-speed takedowns at the center of the World Tour.",
+  "overview": "Road Rage scores takedowns against the clock, while Crash events reward the chain reactions set off at dedicated junctions.",
+  "modes": [
+    "World Tour",
+    "Road Rage",
+    "Crash",
+    "Face-Off",
+    "Eliminator",
+    "Burning Lap"
+  ],
+  "tracks": [
+    {
+      "name": "Silver Lake",
+      "type": "Road circuit"
+    },
+    {
+      "name": "Waterfront",
+      "type": "Street circuit"
+    },
+    {
+      "name": "Alpine",
+      "type": "Mountain course"
+    },
+    {
+      "name": "Downtown",
+      "type": "Street circuit"
+    }
+  ],
+  "trackSource": "https://burnout.fandom.com/wiki/Vehicles_(Burnout_3)",
+  "releases": [
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://burnout.fandom.com/wiki/Vehicles_(Burnout_3)"
+}

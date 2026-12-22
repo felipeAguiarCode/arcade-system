@@ -1,0 +1,196 @@
+{
+  "scope": "PSP playable vehicles listed in the vehicle index, including pursuit variants",
+  "complete": false,
+  "sources": [
+    [
+      "PSP vehicle and unlock index",
+      "https://www.igcd.net/game.php?id=1000015445"
+    ],
+    [
+      "PSP garage and engine-sound showcase",
+      "https://www.youtube.com/watch?v=4Gsa-zDCmWM"
+    ]
+  ],
+  "cars": [
+    [
+      "Aston Martin",
+      "DB9",
+      "FR"
+    ],
+    [
+      "Audi",
+      "R8 4.2 FSI quattro",
+      "AWD"
+    ],
+    [
+      "BMW",
+      "M3 (E92)",
+      "FR"
+    ],
+    [
+      "Chevrolet",
+      "Corvette Z06 (C6)",
+      "FR"
+    ],
+    [
+      "Chrysler",
+      "300C",
+      "FR"
+    ],
+    [
+      "Dodge",
+      "Charger SRT8",
+      "FR"
+    ],
+    [
+      "Dodge",
+      "Charger Pursuit",
+      "FR"
+    ],
+    [
+      "Dodge",
+      "Viper SRT-10",
+      "FR"
+    ],
+    [
+      "Ford",
+      "GT (2006)",
+      "MR"
+    ],
+    [
+      "Ford",
+      "Mustang Fastback '67",
+      "FR"
+    ],
+    [
+      "Ford",
+      "Mustang GT (S197)",
+      "FR"
+    ],
+    [
+      "Ford",
+      "Mustang (S197) Pursuit",
+      "FR"
+    ],
+    [
+      "Lamborghini",
+      "Gallardo",
+      "AWD"
+    ],
+    [
+      "Lamborghini",
+      "Gallardo Pursuit",
+      "AWD"
+    ],
+    [
+      "Lotus",
+      "Elise",
+      "MR"
+    ],
+    [
+      "Mazda",
+      "Mazdaspeed3",
+      "FF"
+    ],
+    [
+      "Mazda",
+      "RX-7 (FD3S)",
+      "FR"
+    ],
+    [
+      "Mazda",
+      "RX-8",
+      "FR"
+    ],
+    [
+      "Mercedes-Benz",
+      "SL 65 AMG",
+      "FR"
+    ],
+    [
+      "Mitsubishi",
+      "Lancer Evolution IX",
+      "AWD"
+    ],
+    [
+      "Mitsubishi",
+      "Lancer Evolution X",
+      "AWD"
+    ],
+    [
+      "Mitsubishi",
+      "Lancer Evolution X Pursuit",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "240SX (S13)",
+      "FR"
+    ],
+    [
+      "Nissan",
+      "350Z (Z33)",
+      "FR"
+    ],
+    [
+      "Nissan",
+      "370Z (Z34)",
+      "FR"
+    ],
+    [
+      "Nissan",
+      "GT-R (R35)",
+      "AWD"
+    ],
+    [
+      "Nissan",
+      "Skyline GT-R (R34)",
+      "AWD"
+    ],
+    [
+      "Pagani",
+      "Zonda F",
+      "MR"
+    ],
+    [
+      "Pontiac",
+      "Firebird Trans Am '79",
+      "FR"
+    ],
+    [
+      "Porsche",
+      "911 GT2 (997)",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 GT2 (997) Pursuit",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "911 GT2 (997) SWAT",
+      "RR"
+    ],
+    [
+      "Porsche",
+      "Carrera GT",
+      "MR"
+    ],
+    [
+      "Porsche",
+      "Cayman S (987)",
+      "MR"
+    ],
+    [
+      "Toyota",
+      "Supra (JZA80)",
+      "FR"
+    ],
+    [
+      "Volkswagen",
+      "Golf GTI (Mk5)",
+      "FF"
+    ]
+  ]
+}

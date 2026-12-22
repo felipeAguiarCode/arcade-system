@@ -1,0 +1,48 @@
+{
+  "title": "Sega Rally 2",
+  "year": 1999,
+  "style": "Arcade rally",
+  "art": "mountain",
+  "description": "Sega expands its arcade rally game for Dreamcast with a longer championship and unlockable rally cars.",
+  "overview": "The arcade courses shift between loose surfaces, snow and tarmac. The home version’s 10-Year Championship adds a longer sequence of events and more garage choices.",
+  "modes": [
+    "Arcade",
+    "10-Year Championship",
+    "Time Attack",
+    "Two-player split-screen"
+  ],
+  "tracks": [
+    {
+      "name": "Desert",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Mountain",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Snowy",
+      "type": "Rally stage"
+    },
+    {
+      "name": "Riviera",
+      "type": "Street course"
+    }
+  ],
+  "trackSource": "https://gamesdb.launchbox-app.com/games/details/7474-sega-rally-2",
+  "releases": [
+    [
+      "Japan",
+      "Japanese"
+    ],
+    [
+      "North America",
+      "English"
+    ],
+    [
+      "Europe",
+      "English and regional localizations"
+    ]
+  ],
+  "source": "https://gamesdb.launchbox-app.com/games/details/7474-sega-rally-2"
+}
